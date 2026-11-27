@@ -1,0 +1,6 @@
+nflreadpy
+pandas
+numpy
+pyarrow
+requests
+streamlit>=1.40
