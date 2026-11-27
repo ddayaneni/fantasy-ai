@@ -1,113 +1,110 @@
 gsis_id,full_name,team,position,report_status,practice_status,report_primary_injury,week
-00-0037004,Hunter Long,ARI,TE,Questionable,Limited Participation in Practice,Knee,10
-00-0037157,Bam Knight,ARI,RB,,Full Participation in Practice,,10
-00-0041044,Zachariah Branch,ATL,WR,Out,Did Not Participate In Practice,Hamstring,10
-00-0036550,Rashod Bateman,BAL,WR,,Full Participation in Practice,,10
-00-0039796,Rasheen Ali,BAL,RB,,Full Participation in Practice,,10
-00-0040879,Matthew Hibner,BAL,TE,,Full Participation in Practice,,10
-00-0040888,Adam Randall,BAL,RB,Questionable,Full Participation in Practice,Neck,10
-00-0038679,Tyrell Shavers,BUF,WR,Questionable,Full Participation in Practice,Knee,10
-00-0038933,Dalton Kincaid,BUF,TE,,Full Participation in Practice,,10
-00-0036555,Chuba Hubbard,CAR,RB,,Full Participation in Practice,,10
-00-0039342,Xavier Legette,CAR,WR,Questionable,Full Participation in Practice,Knee,10
-00-0039344,Jonathon Brooks,CAR,RB,Doubtful,Limited Participation in Practice,Groin,10
-00-0040644,Trevor Etienne,CAR,RB,,Full Participation in Practice,,10
-00-0038619,Andrei Iosivas,CIN,WR,Doubtful,Full Participation in Practice,Thumb,10
-00-0040663,Harold Fannin Jr.,CLE,TE,,Full Participation in Practice,,10
-00-0041037,Denzel Boston,CLE,WR,Questionable,Limited Participation in Practice,Toe,10
-00-0037120,Tyler Goodson,DAL,RB,Out,Did Not Participate In Practice,Ankle,10
-00-0037247,George Pickens,DAL,WR,,Full Participation in Practice,,10
-00-0037801,KaVontae Turpin,DAL,WR,,Full Participation in Practice,,10
-00-0038041,Jake Ferguson,DAL,TE,Out,Did Not Participate In Practice,Knee,10
-00-0038547,Luke Schoonmaker,DAL,TE,,Full Participation in Practice,,10
-00-0039062,Jonathan Mingo,DAL,WR,Out,Did Not Participate In Practice,Ankle,10
-00-0039530,Brevyn Spann-Ford,DAL,TE,,Full Participation in Practice,,10
-00-0033106,Jared Goff,DET,QB,,Full Participation in Practice,,10
-00-0036963,Amon-Ra St. Brown,DET,WR,Questionable,Limited Participation in Practice,Rib,10
-00-0038896,Jacob Saylors,DET,RB,,Full Participation in Practice,,10
-00-0039364,Sione Vaki,DET,RB,Questionable,Limited Participation in Practice,Ankle,10
-00-0035700,Josh Jacobs,GB,RB,Out,Did Not Participate In Practice,Finger,10
-00-0037091,Bo Melton,GB,WR,,Full Participation in Practice,,10
-00-0038090,Skyy Moore,GB,WR,Questionable,Limited Participation in Practice,Ankle,10
-00-0038589,Josh Whyle,GB,TE,Out,Did Not Participate In Practice,Concussion,10
-00-0038685,Chris Brooks,GB,RB,Questionable,Limited Participation in Practice,Ankle,10
-00-0040009,Savion Williams,GB,WR,,Limited Participation in Practice,,10
-00-0035685,David Montgomery,HOU,RB,Questionable,Full Participation in Practice,Groin,10
-00-0036556,Brevin Jordan,HOU,TE,Out,Did Not Participate In Practice,Finger,10
-00-0038977,Tank Dell,HOU,WR,,Full Participation in Practice,,10
-00-0039849,Marvin Harrison Jr.,HOU,WR,Out,Did Not Participate In Practice,Hamstring,10
-00-0040583,Woody Marks,HOU,RB,,Full Participation in Practice,,10
-00-0033217,Mo Alie-Cox,IND,TE,Out,Did Not Participate In Practice,Groin,10
-00-0036223,Jonathan Taylor,IND,RB,,Full Participation in Practice,,10
-00-0038394,Will Mallory,IND,TE,Questionable,Limited Participation in Practice,Hamstring,10
-00-0034960,Jakobi Meyers,JAX,WR,,Limited Participation in Practice,,10
-00-0038611,Chris Rodriguez Jr.,JAX,RB,,Limited Participation in Practice,,10
-00-0040719,Bhayshul Tuten,JAX,RB,,Limited Participation in Practice,,10
-00-0030506,Travis Kelce,KC,TE,,Full Participation in Practice,,10
-00-0033873,Patrick Mahomes,KC,QB,,Full Participation in Practice,,10
-00-0036945,Justin Fields,KC,QB,,Full Participation in Practice,,10
-00-0038134,Kenneth Walker III,KC,RB,Questionable,Did Not Participate In Practice,Groin,10
-00-0039067,Rashee Rice,KC,WR,,Full Participation in Practice,,10
-00-0039894,Xavier Worthy,KC,WR,,Full Participation in Practice,,10
-00-0040959,Jaydn Ott,KC,RB,Questionable,Limited Participation in Practice,Hamstring,10
-00-0026498,Matthew Stafford,LA,QB,,Full Participation in Practice,,10
-00-0033110,Tyler Higbee,LA,TE,,Limited Participation in Practice,,10
-00-0036244,Colby Parkinson,LA,TE,,Full Participation in Practice,,10
-00-0039074,Davis Allen,LA,TE,Questionable,Limited Participation in Practice,Oblique,10
-00-0039075,Puka Nacua,LA,WR,,Did Not Participate In Practice,,10
-00-0040737,Terrance Ferguson,LA,TE,Out,Did Not Participate In Practice,Ankle,10
-00-0033885,David Njoku,LAC,TE,Questionable,Full Participation in Practice,Fibula,10
-00-0038454,Keaton Mitchell,LAC,RB,,Full Participation in Practice,,10
-00-0039915,Ladd McConkey,LAC,WR,Questionable,Did Not Participate In Practice,Back,10
-00-0040727,Tre Harris,LAC,WR,,Full Participation in Practice,,10
-00-0041550,Brenen Thompson,LAC,WR,Doubtful,Did Not Participate In Practice,Hamstring,10
-00-0034365,Ian Thomas,LV,TE,,Full Participation in Practice,,10
-00-0040581,Dont'e Thornton Jr.,LV,WR,Questionable,Did Not Participate In Practice,Back,10
-00-0038728,Jared Wayne,MIA,WR,Out,Did Not Participate In Practice,Quadricep,10
-00-0039874,Jaylen Wright,MIA,RB,,Full Participation in Practice,,10
-00-0041096,Kaytron Allen,MIA,RB,,Full Participation in Practice,,10
-00-0041524,Will Kacmarek,MIA,TE,,Full Participation in Practice,,10
-00-0041525,Chris Bell,MIA,WR,Doubtful,Did Not Participate In Practice,Knee,10
-00-0032950,Carson Wentz,MIN,QB,,Full Participation in Practice,,10
-00-0035228,Kyler Murray,MIN,QB,Out,Did Not Participate In Practice,Hamstring,10
-00-0035229,T.J. Hockenson,MIN,TE,Out,Did Not Participate In Practice,Wrist,10
-00-0036259,Jauan Jennings,MIN,WR,Out,Did Not Participate In Practice,Calf,10
-00-0038994,Jordan Addison,MIN,WR,Questionable,Limited Participation in Practice,Thumb,10
-00-0033090,Hunter Henry,NE,TE,,Limited Participation in Practice,,10
-00-0035676,A.J. Brown,NE,WR,Questionable,Limited Participation in Practice,Ankle,10
-00-0036875,Rhamondre Stevenson,NE,RB,Questionable,Limited Participation in Practice,Knee,10
-00-0038564,Cameron Latu,NE,TE,Questionable,Limited Participation in Practice,Back,10
-00-0039851,Drake Maye,NE,QB,,Full Participation in Practice,,10
-00-0040734,TreVeyon Henderson,NE,RB,Out,Did Not Participate In Practice,Illness,10
-00-0033906,Alvin Kamara,NO,RB,,Full Participation in Practice,,10
-00-0035644,Noah Fant,NO,TE,,Full Participation in Practice,,10
-00-0036973,Travis Etienne,NO,RB,Questionable,Full Participation in Practice,Hamstring,10
-00-0041326,CJ Donaldson,NO,RB,Out,Did Not Participate In Practice,Shoulder,10
-00-0036309,Darnell Mooney,NYG,WR,,Full Participation in Practice,,10
-00-0038576,Charlie Jones,NYG,WR,,Full Participation in Practice,,10
-00-0039337,Malik Nabers,NYG,WR,,Full Participation in Practice,,10
-00-0039847,Theo Johnson,NYG,TE,,Full Participation in Practice,,10
-00-0039923,J.J. McCarthy,NYG,QB,,Full Participation in Practice,,10
-00-0040715,Cam Skattebo,NYG,RB,,Full Participation in Practice,,10
-00-0037740,Garrett Wilson,NYJ,WR,Questionable,Full Participation in Practice,Concussion,10
-00-0039890,Adonai Mitchell,NYJ,WR,Questionable,Full Participation in Practice,Knee,10
-00-0041511,Omar Cooper Jr.,NYJ,WR,Questionable,Full Participation in Practice,Ankle,10
-00-0036862,Ben Skowronek,PIT,WR,,Full Participation in Practice,,10
-00-0038558,Darnell Washington,PIT,TE,,Full Participation in Practice,,10
-00-0034869,Sam Darnold,SEA,QB,Out,Did Not Participate In Practice,Ribs,10
-00-0035704,Drew Lock,SEA,QB,,Limited Participation in Practice,,10
-00-0037545,Rashid Shaheed,SEA,WR,,Full Participation in Practice,,10
-00-0038543,Jaxon Smith-Njigba,SEA,WR,,Full Participation in Practice,,10
-00-0039793,AJ Barner,SEA,TE,,Full Participation in Practice,,10
-00-0031408,Mike Evans,SF,WR,Out,Did Not Participate In Practice,Achilles,10
-00-0032775,Demarcus Robinson,SF,WR,,Full Participation in Practice,,10
-00-0033280,Christian McCaffrey,SF,RB,,Full Participation in Practice,,10
-00-0035719,Deebo Samuel Sr.,SF,WR,,Full Participation in Practice,,10
-00-0035261,Tony Pollard,TEN,RB,,Full Participation in Practice,,10
-00-0039032,Tyjae Spears,TEN,RB,Questionable,Full Participation in Practice,Knee,10
-00-0041438,Carnell Tate,TEN,WR,Out,Did Not Participate In Practice,Shoulder,10
-00-0036628,John Bates,WAS,TE,,Full Participation in Practice,,10
-00-0037742,Treylon Burks,WAS,WR,,Did Not Participate In Practice,,10
-00-0037809,Chig Okonkwo,WAS,TE,,Full Participation in Practice,,10
-00-0039686,Colson Yankoff,WAS,TE,Out,Did Not Participate In Practice,Knee,10
-00-0039910,Jayden Daniels,WAS,QB,,Full Participation in Practice,,10
+00-0037004,Hunter Long,ARI,TE,,Limited Participation in Practice,,12
+00-0041561,Carson Beck,ARI,QB,,Did Not Participate In Practice,,12
+00-0037741,Jahan Dotson,ATL,WR,,Did Not Participate In Practice,,12
+00-0041044,Zachariah Branch,ATL,WR,,Did Not Participate In Practice,,12
+00-0032764,Derrick Henry,BAL,RB,,Full Participation in Practice,,12
+00-0036550,Rashod Bateman,BAL,WR,,Full Participation in Practice,,12
+00-0039064,Zay Flowers,BAL,WR,,Full Participation in Practice,,12
+00-0035537,Ty Johnson,BUF,RB,,Full Participation in Practice,,12
+00-0038933,Dalton Kincaid,BUF,TE,Questionable,Limited Participation in Practice,Thumb,12
+00-0040194,Jackson Hawes,BUF,TE,,Full Participation in Practice,,12
+00-0031610,Darren Waller,CAR,TE,,Limited Participation in Practice,,12
+00-0036825,Feleipe Franks,CAR,TE,,Limited Participation in Practice,,12
+00-0037005,Tommy Tremble,CAR,TE,,Limited Participation in Practice,,12
+00-0039150,Bryce Young,CAR,QB,,Full Participation in Practice,,12
+00-0039344,Jonathon Brooks,CAR,RB,,Full Participation in Practice,,12
+00-0040124,Tetairoa McMillan,CAR,WR,,Did Not Participate In Practice,,12
+00-0040187,Mitchell Evans,CAR,TE,,Did Not Participate In Practice,,12
+00-0039021,Roschon Johnson,CHI,RB,Out,Did Not Participate In Practice,Ankle,12
+00-0038619,Andrei Iosivas,CIN,WR,,Full Participation in Practice,,12
+00-0038710,Blake Whiteheart,CLE,TE,,Full Participation in Practice,,12
+00-0040466,Raheim Sanders,CLE,RB,,Limited Participation in Practice,,12
+00-0040663,Harold Fannin Jr.,CLE,TE,,Full Participation in Practice,,12
+00-0041037,Denzel Boston,CLE,WR,,Did Not Participate In Practice,,12
+00-0033077,Dak Prescott,DAL,QB,,Full Participation in Practice,,12
+00-0038041,Jake Ferguson,DAL,TE,Out,Did Not Participate In Practice,Knee,12
+00-0039062,Jonathan Mingo,DAL,WR,Out,Did Not Participate In Practice,Ankle,12
+00-0036158,J.K. Dobbins,DEN,RB,,Did Not Participate In Practice,,12
+00-0037085,Tyler Badie,DEN,RB,Questionable,Full Participation in Practice,Thumb,12
+00-0040134,Pat Bryant,DEN,WR,,Full Participation in Practice,,12
+00-0040240,Caleb Lohner,DEN,TE,Out,Full Participation in Practice,Foot,12
+00-0039065,Sam LaPorta,DET,TE,,Full Participation in Practice,,12
+00-0035700,Josh Jacobs,GB,RB,Questionable,Limited Participation in Practice,Finger,12
+00-0037091,Bo Melton,GB,WR,Questionable,Limited Participation in Practice,Thigh,12
+00-0038090,Skyy Moore,GB,WR,Questionable,Limited Participation in Practice,Ankle,12
+00-0034383,Dalton Schultz,HOU,TE,,Limited Participation in Practice,,12
+00-0035685,David Montgomery,HOU,RB,,Limited Participation in Practice,,12
+00-0036556,Brevin Jordan,HOU,TE,,Did Not Participate In Practice,,12
+00-0038608,Kayshon Boutte,HOU,WR,,Did Not Participate In Practice,,12
+00-0039849,Marvin Harrison Jr.,HOU,WR,,Full Participation in Practice,,12
+00-0040583,Woody Marks,HOU,RB,,Full Participation in Practice,,12
+00-0037292,Andrew Ogletree,IND,TE,,Full Participation in Practice,,12
+00-0038394,Will Mallory,IND,TE,,Did Not Participate In Practice,,12
+00-0041125,Seth McGowan,IND,RB,,Did Not Participate In Practice,,12
+00-0041132,Deion Burks,IND,WR,,Full Participation in Practice,,12
+00-0034960,Jakobi Meyers,JAX,WR,,Limited Participation in Practice,,12
+00-0038606,Parker Washington,JAX,WR,,Limited Participation in Practice,,12
+00-0038611,Chris Rodriguez Jr.,JAX,RB,,Full Participation in Practice,,12
+00-0040719,Bhayshul Tuten,JAX,RB,,Did Not Participate In Practice,,12
+00-0033873,Patrick Mahomes,KC,QB,,Full Participation in Practice,,12
+00-0036637,Noah Gray,KC,TE,Questionable,Full Participation in Practice,Rib,12
+00-0038134,Kenneth Walker III,KC,RB,Out,Did Not Participate In Practice,Groin,12
+00-0039067,Rashee Rice,KC,WR,,Full Participation in Practice,,12
+00-0026498,Matthew Stafford,LA,QB,,Full Participation in Practice,,12
+00-0033110,Tyler Higbee,LA,TE,,Full Participation in Practice,,12
+00-0036244,Colby Parkinson,LA,TE,,Full Participation in Practice,,12
+00-0037840,Kyren Williams,LA,RB,,Full Participation in Practice,,12
+00-0039074,Davis Allen,LA,TE,,Full Participation in Practice,,12
+00-0040737,Terrance Ferguson,LA,TE,Out,Did Not Participate In Practice,Ankle,12
+00-0033885,David Njoku,LAC,TE,,Did Not Participate In Practice,,12
+00-0036355,Justin Herbert,LAC,QB,,Did Not Participate In Practice,,12
+00-0038454,Keaton Mitchell,LAC,RB,,Did Not Participate In Practice,,12
+00-0041550,Brenen Thompson,LAC,WR,,Did Not Participate In Practice,,12
+00-0037093,Dareke Young,LV,WR,,Full Participation in Practice,,12
+00-0039066,Michael Mayer,LV,TE,,Full Participation in Practice,,12
+00-0039338,Brock Bowers,LV,TE,,Limited Participation in Practice,,12
+00-0038728,Jared Wayne,MIA,WR,,Did Not Participate In Practice,,12
+00-0035228,Kyler Murray,MIN,QB,,Limited Participation in Practice,,12
+00-0038994,Jordan Addison,MIN,WR,,Did Not Participate In Practice,,12
+00-0040154,Tai Felton,MIN,WR,,Full Participation in Practice,,12
+00-0040506,Myles Price,MIN,WR,,Limited Participation in Practice,,12
+00-0035676,A.J. Brown,NE,WR,,Did Not Participate In Practice,,12
+00-0037816,Romeo Doubs,NE,WR,,Limited Participation in Practice,,12
+00-0039851,Drake Maye,NE,QB,,Did Not Participate In Practice,,12
+00-0036040,Juwan Johnson,NO,TE,,Did Not Participate In Practice,,12
+00-0036309,Darnell Mooney,NYG,WR,,Full Participation in Practice,,12
+00-0037838,Isaiah Likely,NYG,TE,,Limited Participation in Practice,,12
+00-0039451,Isaiah Williams,NYJ,WR,,Full Participation in Practice,,12
+00-0041511,Omar Cooper Jr.,NYJ,WR,,Did Not Participate In Practice,,12
+00-0034351,Dallas Goedert,PHI,TE,,Full Participation in Practice,,12
+00-0034844,Saquon Barkley,PHI,RB,,Full Participation in Practice,,12
+00-0036912,DeVonta Smith,PHI,WR,,Full Participation in Practice,,12
+00-0037132,Britain Covey,PHI,WR,,Full Participation in Practice,,12
+00-0038400,Tanner McKee,PHI,QB,,Full Participation in Practice,,12
+00-0039746,Will Shipley,PHI,RB,,Limited Participation in Practice,,12
+00-0023459,Aaron Rodgers,PIT,QB,,Did Not Participate In Practice,,12
+00-0036252,Michael Pittman,PIT,WR,,Full Participation in Practice,,12
+00-0036862,Ben Skowronek,PIT,WR,Out,Did Not Participate In Practice,Calf,12
+00-0034869,Sam Darnold,SEA,QB,,Full Participation in Practice,,12
+00-0035704,Drew Lock,SEA,QB,,Limited Participation in Practice,,12
+00-0038543,Jaxon Smith-Njigba,SEA,WR,,Limited Participation in Practice,,12
+00-0040058,Nick Kallerup,SEA,TE,,Full Participation in Practice,,12
+00-0040673,Jalen Milroe,SEA,QB,,Did Not Participate In Practice,,12
+00-0030279,Keenan Allen,SF,WR,,Full Participation in Practice,,12
+00-0031408,Mike Evans,SF,WR,,Limited Participation in Practice,,12
+00-0033280,Christian McCaffrey,SF,RB,,Full Participation in Practice,,12
+00-0037834,Brock Purdy,SF,QB,,Did Not Participate In Practice,,12
+00-0040172,Jordan Watkins,SF,WR,,Did Not Participate In Practice,,12
+00-0034855,Baker Mayfield,TB,QB,,Full Participation in Practice,,12
+00-0038129,Cade Otton,TB,TE,,Full Participation in Practice,,12
+00-0039855,Jalen McMillan,TB,WR,,Full Participation in Practice,,12
+00-0035261,Tony Pollard,TEN,RB,,Did Not Participate In Practice,,12
+00-0036876,Kylen Granson,TEN,TE,,Full Participation in Practice,,12
+00-0041438,Carnell Tate,TEN,WR,,Full Participation in Practice,,12
+00-0031588,Stefon Diggs,WAS,WR,,Did Not Participate In Practice,,12
+00-0036628,John Bates,WAS,TE,,Full Participation in Practice,,12
+00-0037256,Rachaad White,WAS,RB,,Full Participation in Practice,,12
+00-0037742,Treylon Burks,WAS,WR,,Limited Participation in Practice,,12
+00-0039686,Colson Yankoff,WAS,TE,,Full Participation in Practice,,12
+00-0039910,Jayden Daniels,WAS,QB,,Full Participation in Practice,,12
