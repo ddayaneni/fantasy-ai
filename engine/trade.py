@@ -2,61 +2,56 @@
 # Roster parsing, best-lineup math, the trade analyzer, and start/sit ranking.
 
 import re
-import difflib
 
 import settings
-from engine.utils import clean_name
+from engine import names
 
 SLOT_ORDER = ["QB", "RB", "WR", "TE"]
 
 
 def build_name_index(df):
-    # If two players share a name, the one with more trade value wins
-    index = {}
-    ordered = df.sort_values("trade_value", ascending=True)
-    for pid, r in ordered.iterrows():
-        index[clean_name(r["name"])] = pid
-    return index
+    return names.build_index(df)
 
 
 def split_names(text):
     parts = re.split(r"[\n,;]+", text)
-    names = []
+    found = []
     for part in parts:
         part = re.sub(r"[\(\[].*?[\)\]]", "", part)    # drop "(TEN)" or "[RB]"
         part = re.sub(r"^\s*[-*\d.]+\s+", "", part)    # drop bullets or numbering
         part = part.strip()
         if part != "":
-            names.append(part)
-    return names
+            found.append(part)
+    return found
 
 
-def find_player(text, name_index):
-    key = clean_name(text)
-    if key == "":
-        return None
-    if key in name_index:
-        return name_index[key]
-    matches = difflib.get_close_matches(key, list(name_index.keys()), n=1, cutoff=0.78)
-    if len(matches) > 0:
-        return name_index[matches[0]]
-    # last name only, if it is unique
-    hits = [k for k in name_index.keys() if k.split(" ")[-1] == key]
-    if len(hits) == 1:
-        return name_index[hits[0]]
-    return None
-
-
-def parse_players(text, df, name_index):
+def parse_players(text, df, index):
+    # Returns (player ids, names that could not be matched, notes about fuzzy matches)
     ids = []
     missing = []
-    for name in split_names(text):
-        pid = find_player(name, name_index)
+    notes = []
+    for typed in split_names(text):
+        pid, note = names.resolve(typed, index)
         if pid is None or pid not in df.index:
-            missing.append(name)
-        elif pid not in ids:
-            ids.append(pid)
-    return ids, missing
+            missing.append(typed)
+        else:
+            if pid not in ids:
+                ids.append(pid)
+            if note != "":
+                notes.append(note)
+    return ids, missing, notes
+
+
+def side_value(values):
+    # In a multi-player deal the best piece counts fully and the rest count less,
+    # because you can only start so many players. Two mid-value players never equal one star.
+    ordered = sorted(values, reverse=True)
+    weights = settings.TRADE_DEPTH_WEIGHTS
+    total = 0.0
+    for i in range(len(ordered)):
+        w = weights[i] if i < len(weights) else weights[-1]
+        total += ordered[i] * w
+    return total
 
 
 def best_lineup(ids, df, league, column="exp_ppg_ros"):
@@ -115,8 +110,10 @@ def analyze_trade(roster_ids, give_ids, get_ids, df, league, slots):
     result = {}
     give = df.loc[give_ids]
     get = df.loc[get_ids]
-    result["value_give"] = float(give["trade_value"].sum())
-    result["value_get"] = float(get["trade_value"].sum())
+    result["value_give_raw"] = float(give["trade_value"].sum())
+    result["value_get_raw"] = float(get["trade_value"].sum())
+    result["value_give"] = side_value(list(give["trade_value"]))
+    result["value_get"] = side_value(list(get["trade_value"]))
     result["value_gain"] = result["value_get"] - result["value_give"]
     result["ros_give"] = float(give["ros_total"].sum())
     result["ros_get"] = float(get["ros_total"].sum())
@@ -191,13 +188,24 @@ def analyze_trade(roster_ids, give_ids, get_ids, df, league, slots):
 
 
 def trade_summary_text(result, give_names, get_names):
-    # Plain, rule-based explanation used when no LLM is available
+    # Plain, rule-based explanation used when no AI is available
     parts = []
-    parts.append(result["verdict"] + ": you give " + ", ".join(give_names) + " and get " + ", ".join(get_names) + ".")
-    parts.append("Trade value moves " + str(int(round(result["value_give"]))) + " out, "
-                 + str(int(round(result["value_get"]))) + " in (" + ("%+d" % int(round(result["value_gain"]))) + ").")
+    if result["verdict"] == "ACCEPT":
+        parts.append("This looks like a good trade for you.")
+    elif result["verdict"] == "REJECT":
+        parts.append("I would pass on this one.")
+    else:
+        parts.append("This one is close.")
+    parts.append("You give " + ", ".join(give_names) + " and get " + ", ".join(get_names) + ".")
+    parts.append("Trade value goes from " + str(int(round(result["value_give"]))) + " to "
+                 + str(int(round(result["value_get"]))) + " (multi-player deals count the best player most).")
     if result["has_roster"]:
-        parts.append("Your best lineup changes by " + ("%+.1f" % result["lineup_gain"]) + " points per week.")
+        gain = result["lineup_gain"]
+        if abs(gain) < 0.3:
+            parts.append("Your best lineup barely changes.")
+        else:
+            parts.append("Your best lineup gets about " + str(round(abs(gain), 1)) + " points per week "
+                         + ("better." if gain > 0 else "worse."))
         needs = []
         for pos in SLOT_ORDER:
             before = result["grades_before"][pos]["label"]
@@ -205,10 +213,10 @@ def trade_summary_text(result, give_names, get_names):
             if before != after:
                 needs.append(pos + " goes from " + before + " to " + after)
         if len(needs) > 0:
-            parts.append("Roster balance: " + "; ".join(needs) + ".")
+            parts.append("Team balance: " + "; ".join(needs) + ".")
     diff = result["playoff_sos_get"] - result["playoff_sos_give"]
     if abs(diff) >= 0.03:
-        parts.append("Playoff schedule (Weeks 15-17) is " + ("easier" if diff > 0 else "harder") + " for what you receive.")
+        parts.append("The fantasy-playoff schedule (Weeks 15-17) is " + ("easier" if diff > 0 else "tougher") + " for the players you get.")
     return " ".join(parts)
 
 
@@ -227,16 +235,17 @@ def start_sit_text(part):
     if top["next_exp"] <= 0:
         return "Nobody here has a game or is available next week."
     diff = top["next_exp"] - second["next_exp"]
-    if diff < 1.0:
-        pick = "Toss-up: " + top["name"] + " and " + second["name"] + " are within " + str(round(diff, 1)) + " points."
-        if top["next_floor"] >= second["next_floor"]:
-            pick += " Lean " + top["name"] + " if you need a safe floor."
-        else:
-            pick += " Lean " + second["name"] + " if you need a safe floor."
-        if top["next_ceiling"] > second["next_ceiling"]:
-            pick += " " + top["name"] + " has the higher ceiling."
-        else:
-            pick += " " + second["name"] + " has the higher ceiling."
-        return pick
-    return ("Start " + top["name"] + ": " + str(round(top["next_exp"], 1)) + " expected vs "
-            + str(round(second["next_exp"], 1)) + " for " + second["name"] + " (+" + str(round(diff, 1)) + ").")
+    if diff >= 1.0:
+        text = ("Start " + top["name"] + ": " + str(round(top["next_exp"], 1)) + " typical points vs "
+                + str(round(second["next_exp"], 1)) + " for " + second["name"] + " (+" + str(round(diff, 1)) + ").")
+    else:
+        text = "Toss-up: " + top["name"] + " and " + second["name"] + " are within " + str(round(diff, 1)) + " points."
+    playing = [r for r in rows if r["next_exp"] > 0]
+    safest = min(playing, key=lambda r: r["next_bust_pct"])
+    upside = max(playing, key=lambda r: r["next_boom_pct"])
+    text += (" Safest: " + safest["name"] + " (" + str(int(round(safest["next_bust_pct"]))) + "% bust below "
+             + str(round(safest["next_bust_thr"], 1)) + " pts).")
+    if upside["name"] != safest["name"] or len(playing) > 1:
+        text += (" Most upside: " + upside["name"] + " (" + str(int(round(upside["next_boom_pct"]))) + "% boom at "
+                 + str(round(upside["next_boom_thr"], 1)) + "+ pts).")
+    return text

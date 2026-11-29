@@ -5,6 +5,7 @@
 import os
 import sys
 import json
+import time
 from datetime import datetime, timezone
 
 import pandas as pd
@@ -13,6 +14,7 @@ import nflreadpy as nfl
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import settings
+from engine.utils import clean_name
 
 DATA_DIR = os.path.join(ROOT, "data")
 SKILL = ["QB", "RB", "WR", "TE"]
@@ -125,10 +127,53 @@ def build_defense_vs_position(weekly):
     return table
 
 
-def build_players(seasons):
-    rosters = nfl.load_rosters(seasons=[settings.CURRENT_SEASON]).to_pandas()
-    rosters = rosters[rosters["position"].isin(SKILL)]
-    rosters = rosters[rosters["status"].isin(["ACT", "RES", "INA"])]
+def same_person(name_a, name_b):
+    # "Chig Okonkwo" and "Chigoziem Okonkwo", "Matt" and "Matthew": same last name, first names start alike
+    a = clean_name(name_a).split(" ")
+    b = clean_name(name_b).split(" ")
+    if len(a) < 2 or len(b) < 2 or a[-1] != b[-1]:
+        return False
+    return a[0].startswith(b[0]) or b[0].startswith(a[0])
+
+
+def add_consensus_only_players(players, all_rosters, weekly, consensus):
+    # A player the experts rank but the roster file does not list at all (a brand-new signing)
+    # still matters if he has NFL stats. Practice-squad and cut players are NOT added.
+    roster_lookup = {}
+    for _, r in all_rosters.iterrows():
+        roster_lookup.setdefault(clean_name(r["full_name"]).split(" ")[-1] + "|" + r["position"], []).append(r["full_name"])
+    latest = weekly.sort_values(["season", "week"]).drop_duplicates(subset="player_id", keep="last").copy()
+    latest["key"] = latest["name"].apply(clean_name) + "|" + latest["position"]
+    by_key = latest.drop_duplicates(subset="key").set_index("key")
+    extra = []
+    for _, c in consensus.iterrows():
+        if c["rank"] > 150:
+            continue
+        last = clean_name(c["player_name"]).split(" ")[-1] + "|" + c["pos"]
+        on_roster = False
+        for roster_name in roster_lookup.get(last, []):
+            if same_person(roster_name, c["player_name"]):
+                on_roster = True
+        if on_roster:
+            continue
+        key = clean_name(c["player_name"]) + "|" + c["pos"]
+        if key not in by_key.index:
+            continue
+        row = by_key.loc[key]
+        seasons_played = weekly[weekly["player_id"] == row["player_id"]]["season"].nunique()
+        extra.append({"gsis_id": row["player_id"], "full_name": c["player_name"], "team": c["team"],
+                      "position": c["pos"], "birth_date": None, "years_exp": max(seasons_played - 1, 0),
+                      "draft_number": None, "status": "ACT", "headshot_url": None, "career_touches": 0})
+        print("Added from consensus:", c["player_name"], c["pos"], int(c["rank"]))
+    if len(extra) == 0:
+        return players
+    return pd.concat([players, pd.DataFrame(extra)], ignore_index=True)
+
+
+def build_players(seasons, weekly, consensus):
+    all_rosters = nfl.load_rosters(seasons=[settings.CURRENT_SEASON]).to_pandas()
+    all_rosters = all_rosters[all_rosters["position"].isin(SKILL)]
+    rosters = all_rosters[all_rosters["status"].isin(["ACT", "RES", "INA"])]
     rosters = rosters.sort_values("week").drop_duplicates(subset="gsis_id", keep="last")
 
     # Career touches (carries + receptions) back to CAREER_START_SEASON
@@ -144,6 +189,7 @@ def build_players(seasons):
             "draft_number", "status", "headshot_url"]
     players = rosters[keep].merge(career, on="gsis_id", how="left")
     players["career_touches"] = players["career_touches"].fillna(0)
+    players = add_consensus_only_players(players, all_rosters, weekly, consensus)
     return players
 
 
@@ -192,20 +238,78 @@ def build_consensus():
     return ranks[keep]
 
 
+def with_retries(fn, *args):
+    # nflverse is hosted on GitHub. If it hiccups, wait a bit and try again before giving up.
+    last_error = None
+    for attempt in range(3):
+        try:
+            return fn(*args)
+        except Exception as e:
+            last_error = e
+            print("Attempt", attempt + 1, "failed:", str(e)[:150])
+            time.sleep(5 * (attempt + 1))
+    raise last_error
+
+
+def optional_table(fn, filename):
+    # Injuries and expert ranks are helpful but not essential. If they fail, keep yesterday's file.
+    try:
+        return with_retries(fn)
+    except Exception as e:
+        path = os.path.join(DATA_DIR, filename)
+        if os.path.exists(path):
+            print("WARNING:", filename, "could not be refreshed, keeping the old copy.", str(e)[:120])
+            return pd.read_csv(path)
+        raise
+
+
+def write_if_changed(filename, text):
+    # Only touch a file when its content really changed, so GitHub does not get empty commits
+    # and the app is not redeployed for nothing. Writes go to a temp file first, then swap in.
+    path = os.path.join(DATA_DIR, filename)
+    if os.path.exists(path):
+        with open(path, "r") as f:
+            if f.read() == text:
+                return False
+    temp_path = path + ".tmp"
+    with open(temp_path, "w") as f:
+        f.write(text)
+    os.replace(temp_path, path)
+    return True
+
+
+def sanity_check(weekly, teams, players, schedule, consensus):
+    # Refuse to overwrite good data with a broken download
+    problems = []
+    if len(weekly) < 3000:
+        problems.append("weekly stats look too small: " + str(len(weekly)))
+    if len(teams) < 30:
+        problems.append("team table has " + str(len(teams)) + " teams")
+    if len(players) < 300:
+        problems.append("player table looks too small: " + str(len(players)))
+    if len(schedule) < 400:
+        problems.append("schedule looks too small: " + str(len(schedule)))
+    if len(consensus) < 100:
+        problems.append("consensus ranks look too small: " + str(len(consensus)))
+    if len(problems) > 0:
+        raise RuntimeError("Data check failed, nothing was saved. " + "; ".join(problems))
+
+
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
     seasons = seasons_list()
     print("Loading play-by-play...")
-    rz_t, rz_c, in10, teams = build_pbp_tables(seasons)
+    rz_t, rz_c, in10, teams = with_retries(build_pbp_tables, seasons)
     print("Loading weekly stats and snaps...")
-    weekly = build_weekly(seasons, rz_t, rz_c, in10)
+    weekly = with_retries(build_weekly, seasons, rz_t, rz_c, in10)
     defense = build_defense_vs_position(weekly)
     teams = teams.merge(defense, on="team", how="left")
     print("Loading rosters, schedule, injuries, consensus...")
-    players = build_players(seasons)
-    schedule = build_schedule()
-    injuries = build_injuries()
-    consensus = build_consensus()
+    schedule = with_retries(build_schedule)
+    injuries = optional_table(build_injuries, "injuries.csv")
+    consensus = optional_table(build_consensus, "consensus.csv")
+    players = with_retries(build_players, seasons, weekly, consensus)
+    sanity_check(weekly, teams, players, schedule, consensus)
 
     current = weekly[weekly["season"] == settings.CURRENT_SEASON]
     last_week = int(current["week"].max())
@@ -215,18 +319,27 @@ def main():
         "next_week": min(last_week + 1, 18),
         "injuries_week": int(injuries["week"].max()),
         "consensus_date": str(consensus["scrape_date"].max()),
-        "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"),
     }
 
-    weekly.to_csv(os.path.join(DATA_DIR, "weekly.csv"), index=False)
-    teams.to_csv(os.path.join(DATA_DIR, "teams.csv"), index=False)
-    players.to_csv(os.path.join(DATA_DIR, "players.csv"), index=False)
-    schedule.to_csv(os.path.join(DATA_DIR, "schedule.csv"), index=False)
-    injuries.to_csv(os.path.join(DATA_DIR, "injuries.csv"), index=False)
-    consensus.to_csv(os.path.join(DATA_DIR, "consensus.csv"), index=False)
-    with open(os.path.join(DATA_DIR, "meta.json"), "w") as f:
-        json.dump(meta, f, indent=2)
-    print("Done:", meta)
+    changed = False
+    for name, table in [("weekly", weekly), ("teams", teams), ("players", players),
+                        ("schedule", schedule), ("injuries", injuries), ("consensus", consensus)]:
+        if write_if_changed(name + ".csv", table.to_csv(index=False)):
+            changed = True
+            print("Updated", name + ".csv")
+
+    # The timestamp only changes when something else did
+    meta_path = os.path.join(DATA_DIR, "meta.json")
+    old_meta = {}
+    if os.path.exists(meta_path):
+        with open(meta_path) as f:
+            old_meta = json.load(f)
+    if changed or old_meta.get("last_week") != meta["last_week"] or "updated_utc" not in old_meta:
+        meta["updated_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+    else:
+        meta["updated_utc"] = old_meta["updated_utc"]
+    write_if_changed("meta.json", json.dumps(meta, indent=2))
+    print("Done. Changed:" , changed, meta)
 
 
 if __name__ == "__main__":

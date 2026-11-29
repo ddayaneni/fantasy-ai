@@ -1,18 +1,31 @@
 name: Update data
 
+# Times are UTC. 12:00 UTC is early morning in the US.
 on:
   schedule:
-    - cron: "0 12 * * 2"    # Tuesday morning (waivers and trades)
-    - cron: "0 13 * * 0"    # Sunday morning (injury reports)
-    - cron: "0 17 * * 0"    # Sunday midday (after inactives, before the 1 PM games)
+    - cron: "0 12 * * 2"     # Tuesday morning: last week's final stats, waivers, trades
+    - cron: "0 22 * * 3"     # Wednesday: first injury report of the week
+    - cron: "0 22 * * 4"     # Thursday: updated injury report
+    - cron: "45 23 * * 4"    # Thursday night: before the Thursday game
+    - cron: "0 21 * * 5"     # Friday: final injury designations
+    - cron: "0 14 * * 0"     # Sunday morning
+    - cron: "45 16 * * 0"    # Sunday: after inactives for the 1 PM games
+    - cron: "0 20 * * 0"     # Sunday: before the late afternoon games
+    - cron: "0 12 * * 1"     # Monday morning: Sunday's results
   workflow_dispatch:         # lets you press a button to run it now
 
 permissions:
   contents: write
 
+# Never run two updates at once. A second run waits for the first one to finish.
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,11 +33,28 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
+      # If this step fails (for example nflverse is down), the job stops here and nothing is committed.
       - run: python pipeline/update_data.py
-      - name: Commit new data
+      # Re-learns how real games turn out so the Boom/Bust percentages stay honest.
+      # If it fails, the old calibration file is kept and the job carries on.
+      - name: Refresh Boom/Bust calibration
+        continue-on-error: true
+        run: python pipeline/calibrate.py
+      - name: Commit and push new data
         run: |
           git config user.name "data-bot"
           git config user.email "data-bot@users.noreply.github.com"
           git add data
-          git diff --staged --quiet || git commit -m "Update data"
-          git push
+          if git diff --staged --quiet; then
+            echo "No data changes. Nothing to commit."
+            exit 0
+          fi
+          git commit -m "Update data"
+          # Pull in anything you pushed in the meantime, then push. Retry a few times if GitHub is busy.
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            echo "Push attempt $attempt failed, retrying..."
+            sleep 10
+          done
+          echo "Could not push after 3 attempts"
+          exit 1
