@@ -1,11 +1,105 @@
 gsis_id,full_name,team,position,report_status,practice_status,report_primary_injury,week
+00-0037157,Bam Knight,ARI,RB,,Did Not Participate In Practice,,13
+00-0041368,Harrison Wallace III,ARI,WR,,Limited Participation in Practice,,13
+00-0041561,Carson Beck,ARI,QB,,Did Not Participate In Practice,,13
+00-0037741,Jahan Dotson,ATL,WR,,Did Not Participate In Practice,,13
+00-0038542,Bijan Robinson,ATL,RB,,Limited Participation in Practice,,13
+00-0041044,Zachariah Branch,ATL,WR,,Full Participation in Practice,,13
+00-0038933,Dalton Kincaid,BUF,TE,,Full Participation in Practice,,13
+00-0031610,Darren Waller,CAR,TE,,Did Not Participate In Practice,,13
+00-0036555,Chuba Hubbard,CAR,RB,,Did Not Participate In Practice,,13
+00-0036825,Feleipe Franks,CAR,TE,,Full Participation in Practice,,13
+00-0037005,Tommy Tremble,CAR,TE,,Full Participation in Practice,,13
+00-0039150,Bryce Young,CAR,QB,,Full Participation in Practice,,13
+00-0039344,Jonathon Brooks,CAR,RB,,Full Participation in Practice,,13
+00-0040187,Mitchell Evans,CAR,TE,,Full Participation in Practice,,13
+00-0039021,Roschon Johnson,CHI,RB,,Full Participation in Practice,,13
+00-0039918,Caleb Williams,CHI,QB,,Full Participation in Practice,,13
+00-0040126,Colston Loveland,CHI,TE,,Did Not Participate In Practice,,13
+00-0041170,Hayden Large,CHI,TE,,Full Participation in Practice,,13
+00-0036410,Tee Higgins,CIN,WR,,Did Not Participate In Practice,,13
+00-0036442,Joe Burrow,CIN,QB,,Limited Participation in Practice,,13
+00-0036407,Jerry Jeudy,CLE,WR,,Limited Participation in Practice,,13
+00-0039920,Malachi Corley,CLE,WR,,Did Not Participate In Practice,,13
+00-0040663,Harold Fannin Jr.,CLE,TE,,Did Not Participate In Practice,,13
+00-0041037,Denzel Boston,CLE,WR,,Did Not Participate In Practice,,13
+00-0041547,KC Concepcion,CLE,WR,,Limited Participation in Practice,,13
+00-0034348,Courtland Sutton,DEN,WR,,Limited Participation in Practice,,13
+00-0038783,Nate Adkins,DEN,TE,,Full Participation in Practice,,13
+00-0040240,Caleb Lohner,DEN,TE,,Full Participation in Practice,,13
+00-0040730,RJ Harvey,DEN,RB,,Full Participation in Practice,,13
+00-0037197,Isiah Pacheco,DET,RB,,Full Participation in Practice,,13
+00-0035700,Josh Jacobs,GB,RB,,Limited Participation in Practice,,13
+00-0038124,Christian Watson,GB,WR,,Limited Participation in Practice,,13
+00-0040667,Matthew Golden,GB,WR,,Limited Participation in Practice,,13
+00-0035685,David Montgomery,HOU,RB,,Limited Participation in Practice,,13
+00-0036556,Brevin Jordan,HOU,TE,,Limited Participation in Practice,,13
+00-0038519,Nikko Remigio,HOU,WR,,Did Not Participate In Practice,,13
+00-0038608,Kayshon Boutte,HOU,WR,,Did Not Participate In Practice,,13
+00-0039163,C.J. Stroud,HOU,QB,,Full Participation in Practice,,13
+00-0039849,Marvin Harrison Jr.,HOU,WR,,Limited Participation in Practice,,13
+00-0034960,Jakobi Meyers,JAX,WR,,Limited Participation in Practice,,13
+00-0036590,Quintin Morris,JAX,TE,,Limited Participation in Practice,,13
+00-0038606,Parker Washington,JAX,WR,,Did Not Participate In Practice,,13
+00-0038935,Brenton Strange,JAX,TE,,Did Not Participate In Practice,,13
+00-0040719,Bhayshul Tuten,JAX,RB,,Did Not Participate In Practice,,13
 00-0030506,Travis Kelce,KC,TE,,Full Participation in Practice,,13
 00-0033873,Patrick Mahomes,KC,QB,,Full Participation in Practice,,13
 00-0036637,Noah Gray,KC,TE,,Full Participation in Practice,,13
 00-0038134,Kenneth Walker III,KC,RB,,Full Participation in Practice,,13
 00-0039067,Rashee Rice,KC,WR,,Full Participation in Practice,,13
-00-0040646,Jalen Royals,KC,WR,,Did Not Participate In Practice,,13
+00-0040646,Jalen Royals,KC,WR,Out,Did Not Participate In Practice,Ankle,13
 00-0026498,Matthew Stafford,LA,QB,,Full Participation in Practice,,13
-00-0033110,Tyler Higbee,LA,TE,,Limited Participation in Practice,,13
+00-0033110,Tyler Higbee,LA,TE,,Full Participation in Practice,,13
 00-0036244,Colby Parkinson,LA,TE,,Full Participation in Practice,,13
 00-0037840,Kyren Williams,LA,RB,,Limited Participation in Practice,,13
+00-0033885,David Njoku,LAC,TE,,Did Not Participate In Practice,,13
+00-0036355,Justin Herbert,LAC,QB,,Limited Participation in Practice,,13
+00-0038454,Keaton Mitchell,LAC,RB,,Did Not Participate In Practice,,13
+00-0038573,Derius Davis,LAC,WR,,Did Not Participate In Practice,,13
+00-0039391,Kimani Vidal,LAC,RB,,Did Not Participate In Practice,,13
+00-0040727,Tre Harris,LAC,WR,,Limited Participation in Practice,,13
+00-0041550,Brenen Thompson,LAC,WR,,Limited Participation in Practice,,13
+00-0037252,Greg Dulcich,MIA,TE,,Limited Participation in Practice,,13
+00-0038728,Jared Wayne,MIA,WR,,Did Not Participate In Practice,,13
+00-0040198,Ollie Gordon II,MIA,RB,,Limited Participation in Practice,,13
+00-0036322,Justin Jefferson,MIN,WR,,Limited Participation in Practice,,13
+00-0038994,Jordan Addison,MIN,WR,,Limited Participation in Practice,,13
+00-0040506,Myles Price,MIN,WR,,Limited Participation in Practice,,13
+00-0033555,Mack Hollins,NE,WR,,Limited Participation in Practice,,13
+00-0037816,Romeo Doubs,NE,WR,,Limited Participation in Practice,,13
+00-0039851,Drake Maye,NE,QB,,Did Not Participate In Practice,,13
+00-0035644,Noah Fant,NO,TE,,Limited Participation in Practice,,13
+00-0036040,Juwan Johnson,NO,TE,,Limited Participation in Practice,,13
+00-0040743,Tyler Shough,NO,QB,,Did Not Participate In Practice,,13
+00-0031503,Jameis Winston,NYG,QB,,Limited Participation in Practice,,13
+00-0038496,Xavier Gipson,NYG,WR,,Full Participation in Practice,,13
+00-0039337,Malik Nabers,NYG,WR,,Did Not Participate In Practice,,13
+00-0039384,Tyrone Tracy Jr.,NYG,RB,,Limited Participation in Practice,,13
+00-0040715,Cam Skattebo,NYG,RB,,Did Not Participate In Practice,,13
+00-0034351,Dallas Goedert,PHI,TE,,Did Not Participate In Practice,,13
+00-0034844,Saquon Barkley,PHI,RB,,Limited Participation in Practice,,13
+00-0036912,DeVonta Smith,PHI,WR,,Did Not Participate In Practice,,13
+00-0037132,Britain Covey,PHI,WR,,Full Participation in Practice,,13
+00-0038400,Tanner McKee,PHI,QB,,Full Participation in Practice,,13
+00-0038555,Tank Bigsby,PHI,RB,,Limited Participation in Practice,,13
+00-0039746,Will Shipley,PHI,RB,,Limited Participation in Practice,,13
+00-0038558,Darnell Washington,PIT,TE,,Did Not Participate In Practice,,13
+00-0031408,Mike Evans,SF,WR,,Did Not Participate In Practice,,13
+00-0035719,Deebo Samuel Sr.,SF,WR,,Did Not Participate In Practice,,13
+00-0036972,Mac Jones,SF,QB,,Limited Participation in Practice,,13
+00-0037834,Brock Purdy,SF,QB,,Limited Participation in Practice,,13
+00-0040172,Jordan Watkins,SF,WR,,Limited Participation in Practice,,13
+00-0038129,Cade Otton,TB,TE,,Full Participation in Practice,,13
+00-0039855,Jalen McMillan,TB,WR,,Full Participation in Practice,,13
+00-0040705,Chimere Dike,TEN,WR,,Did Not Participate In Practice,,13
+00-0041438,Carnell Tate,TEN,WR,,Limited Participation in Practice,,13
+00-0031588,Stefon Diggs,WAS,WR,,Did Not Participate In Practice,,13
+00-0033699,Austin Ekeler,WAS,RB,,Limited Participation in Practice,,13
+00-0036626,Dyami Brown,WAS,WR,,Full Participation in Practice,,13
+00-0036628,John Bates,WAS,TE,,Full Participation in Practice,,13
+00-0037742,Treylon Burks,WAS,WR,,Limited Participation in Practice,,13
+00-0037809,Chig Okonkwo,WAS,TE,,Full Participation in Practice,,13
+00-0039355,Luke McCaffrey,WAS,WR,,Did Not Participate In Practice,,13
+00-0039910,Jayden Daniels,WAS,QB,,Full Participation in Practice,,13
+00-0041040,Antonio Williams,WAS,WR,,Did Not Participate In Practice,,13
