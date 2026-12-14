@@ -34,11 +34,11 @@ gsis_id,full_name,team,position,report_status,practice_status,report_primary_inj
 00-0037292,Andrew Ogletree,IND,TE,Questionable,Did Not Participate In Practice,Knee,14
 00-0038394,Will Mallory,IND,TE,Out,Did Not Participate In Practice,Hamstring,14
 00-0041125,Seth McGowan,IND,RB,Questionable,Did Not Participate In Practice,Hamstring,14
-00-0034960,Jakobi Meyers,JAX,WR,,Limited Participation in Practice,,14
-00-0036590,Quintin Morris,JAX,TE,,Limited Participation in Practice,,14
-00-0038606,Parker Washington,JAX,WR,,Limited Participation in Practice,,14
+00-0034960,Jakobi Meyers,JAX,WR,,Full Participation in Practice,,14
+00-0036590,Quintin Morris,JAX,TE,,Full Participation in Practice,,14
+00-0038606,Parker Washington,JAX,WR,Out,Limited Participation in Practice,Shoulder,14
 00-0038935,Brenton Strange,JAX,TE,,Full Participation in Practice,,14
-00-0040719,Bhayshul Tuten,JAX,RB,,Limited Participation in Practice,,14
+00-0040719,Bhayshul Tuten,JAX,RB,Questionable,Limited Participation in Practice,Ankle,14
 00-0033873,Patrick Mahomes,KC,QB,,Full Participation in Practice,,14
 00-0039067,Rashee Rice,KC,WR,,Full Participation in Practice,,14
 00-0026498,Matthew Stafford,LA,QB,,Full Participation in Practice,,14
@@ -66,7 +66,7 @@ gsis_id,full_name,team,position,report_status,practice_status,report_primary_inj
 00-0041326,CJ Donaldson,NO,RB,Out,Did Not Participate In Practice,Knee,14
 00-0037838,Isaiah Likely,NYG,TE,,Full Participation in Practice,,14
 00-0039337,Malik Nabers,NYG,WR,,Did Not Participate In Practice,,14
-00-0039384,Tyrone Tracy Jr.,NYG,RB,Questionable,Limited Participation in Practice,Hamstring,14
+00-0039384,Tyrone Tracy Jr.,NYG,RB,,Limited Participation in Practice,,14
 00-0040715,Cam Skattebo,NYG,RB,,Limited Participation in Practice,,14
 00-0041511,Omar Cooper Jr.,NYJ,WR,,Full Participation in Practice,,14
 00-0034351,Dallas Goedert,PHI,TE,Out,Did Not Participate In Practice,Shoulder,14
@@ -80,8 +80,8 @@ gsis_id,full_name,team,position,report_status,practice_status,report_primary_inj
 00-0039398,Joe Milton III,PHI,QB,,Full Participation in Practice,,14
 00-0039746,Will Shipley,PHI,RB,,Full Participation in Practice,,14
 00-0040867,Makai Lemon,PHI,WR,,Full Participation in Practice,,14
-00-0033757,Robert Tonyan,PIT,TE,,Limited Participation in Practice,,14
-00-0036139,Rico Dowdle,PIT,RB,,Full Participation in Practice,,14
+00-0033757,Robert Tonyan,PIT,TE,,Full Participation in Practice,,14
+00-0036139,Rico Dowdle,PIT,RB,Questionable,Did Not Participate In Practice,Concussion,14
 00-0038558,Darnell Washington,PIT,TE,,Full Participation in Practice,,14
 00-0037156,Irvin Charles,SEA,WR,,Full Participation in Practice,,14
 00-0038543,Jaxon Smith-Njigba,SEA,WR,,Full Participation in Practice,,14
