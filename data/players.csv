@@ -54,12 +54,12 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0032268,Marcus Mariota,WAS,QB,1993-10-30 00:00:00,11,2.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/grx6m1fmu1odltjo3y31",407.0
 00-0032392,Austin Hooper,ATL,TE,1994-10-29 00:00:00,10,81.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xcl350pogjbc7ilaqhjk",441.0
 00-0032394,Nick Vannett,BAL,TE,1993-03-06 00:00:00,10,94.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sucdjww1vvcd1uxjfspi",108.0
-00-0030279,Keenan Allen,SF,WR,1992-04-27 00:00:00,13,76.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cldoddx3sjdogmntzwb0",918.0
+00-0030279,Keenan Allen,SF,WR,1992-04-27 00:00:00,13,76.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cldoddx3sjdogmntzwb0",920.0
 00-0030506,Travis Kelce,KC,TE,1989-10-05 00:00:00,13,63.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dpxovcfku6ud2aohgf6a",1007.0
 00-0030565,Geno Smith,NYJ,QB,1990-10-10 00:00:00,13,39.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q8wfqvmy7cwxdi35dtby",255.0
-00-0031236,Brandin Cooks,SF,WR,1993-09-25 00:00:00,12,20.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ll2yngutrbgdrjop5kp8",645.0
+00-0031236,Brandin Cooks,SF,WR,1993-09-25 00:00:00,12,20.0,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ll2yngutrbgdrjop5kp8",645.0
 00-0031381,Davante Adams,LA,WR,1992-12-24 00:00:00,12,53.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tdzluk4xau3arxqk9zsl",962.0
-00-0031408,Mike Evans,SF,WR,1993-08-21 00:00:00,12,7.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zc4ujpmndyxrbiyyjomz",765.0
+00-0031408,Mike Evans,SF,WR,1993-08-21 00:00:00,12,7.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zc4ujpmndyxrbiyyjomz",770.0
 00-0031484,Chris Manhertz,NYG,TE,1992-04-10 00:00:00,11,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bw0kytk1nwrdln9t3wzg",31.0
 00-0031503,Jameis Winston,NYG,QB,1994-01-06 00:00:00,11,1.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e5qyxnibbyawi0pvfpjl",305.0
 00-0041525,Chris Bell,MIA,WR,2004-06-07 00:00:00,0,94.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fm5rlhfcjhiiaaf1y5ss",25.0
@@ -68,10 +68,10 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0028118,Tyrod Taylor,GB,QB,1989-08-03 00:00:00,15,180.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/whpztm9akd7yefplp37r",305.0
 00-0028986,Case Keenum,CHI,QB,1988-02-17 00:00:00,14,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/weixhyzal4ntsyszyepu",119.0
 00-0029604,Kirk Cousins,MIN,QB,1988-08-19 00:00:00,14,102.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/flrd5rbq2tiqee9qoddi",341.0
-00-0029892,Kyle Juszczyk,SF,RB,1991-04-23 00:00:00,13,130.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tsejiiddtouukwyyqr9q",326.0
+00-0029892,Kyle Juszczyk,SF,RB,1991-04-23 00:00:00,13,130.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tsejiiddtouukwyyqr9q",328.0
 00-0030061,Zach Ertz,PHI,TE,1990-11-10 00:00:00,13,35.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wjrpv33u7yraxdjsjgrj",665.0
 00-0035045,D.J. Montgomery,IND,WR,1996-11-17 00:00:00,7,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpo0g9pqvia4lh2noq33",6.0
-00-0035100,Jake Browning,LAC,QB,1996-04-11 00:00:00,7,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/isw3v1hnu2vogyayxlmy",39.0
+00-0035100,Jake Browning,LAC,QB,1996-04-11 00:00:00,7,,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/isw3v1hnu2vogyayxlmy",39.0
 00-0035125,Alec Ingold,LAC,RB,1996-07-09 00:00:00,7,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/saqgxmq3xrr68byket0r",113.0
 00-0035208,Olamide Zaccheaus,ATL,WR,1997-07-23 00:00:00,7,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxamgrryctedlz0coeyd",205.0
 00-0035228,Kyler Murray,MIN,QB,1997-08-07 00:00:00,7,1.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qzoa3bglbgxpxcvjqzo1",561.0
@@ -112,7 +112,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0035689,Dawson Knox,BUF,TE,1996-11-14 00:00:00,7,96.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ihlvyh95aub97tfklmr1",250.0
 00-0035700,Josh Jacobs,GB,RB,1998-02-11 00:00:00,7,24.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uceokxeo0uqrqms3e3vl",2199.0
 00-0035704,Drew Lock,SEA,QB,1996-11-10 00:00:00,7,42.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vdixnkk1uglfpwowalf8",115.0
-00-0035719,Deebo Samuel Sr.,SF,WR,1996-01-15 00:00:00,7,36.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bx7cvgnszdejmr2durbb",679.0
+00-0035719,Deebo Samuel Sr.,SF,WR,1996-01-15 00:00:00,7,36.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bx7cvgnszdejmr2durbb",684.0
 00-0035891,Cody White,MIN,WR,1998-11-28 00:00:00,6,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mdyb0bh56hbtql2frebv",20.0
 00-0035993,Tyler Huntley,BAL,QB,1998-02-03 00:00:00,6,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fxyjf9d5qkwqjdd8ypvv",183.0
 00-0036020,Salvon Ahmed,CHI,RB,1998-12-29 00:00:00,6,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hic7tce2wdcqy01ucjjw",224.0
@@ -161,7 +161,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0036290,Cole Kmet,CHI,TE,1999-03-10 00:00:00,6,43.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ysnui8mzlu2fo70ub0yt",305.0
 00-0036309,Darnell Mooney,NYG,WR,1997-10-29 00:00:00,6,173.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kia454gkscmvdtkvz0mx",345.0
 00-0036322,Justin Jefferson,MIN,WR,1999-06-16 00:00:00,6,22.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tzx1iqbxxa1807m6olwj",671.0
-00-0036355,Justin Herbert,LAC,QB,1998-03-10 00:00:00,6,6.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jnkspnntgebegzp4ghve",440.0
+00-0036355,Justin Herbert,LAC,QB,1998-03-10 00:00:00,6,6.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jnkspnntgebegzp4ghve",443.0
 00-0036358,CeeDee Lamb,DAL,WR,1999-04-08 00:00:00,6,17.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mbblzwtynxr15ovzkevi",731.0
 00-0036387,Jalen Reagor,MIA,WR,1999-01-02 00:00:00,6,21.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/obnrlnx4utwmgfum9fbt",109.0
 00-0037004,Hunter Long,ARI,TE,1998-08-19 00:00:00,5,81.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zu9wzaatrgpkwost3kwo",25.0
@@ -174,7 +174,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0037085,Tyler Badie,DEN,RB,1999-02-07 00:00:00,4,196.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ghhul5piv9vzeih6atsj",64.0
 00-0036970,Kyle Pitts,ATL,TE,2000-10-06 00:00:00,5,4.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xczipzxvytnmvgznhhb4",324.0
 00-0036971,Trevor Lawrence,JAX,QB,1999-10-06 00:00:00,5,1.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k9uzdernqkx7oquy7dkg",355.0
-00-0036972,Mac Jones,SF,QB,1998-09-05 00:00:00,5,15.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mbdwfwiuhl0ib5ajtmzq",195.0
+00-0036972,Mac Jones,SF,QB,1998-09-05 00:00:00,5,15.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mbdwfwiuhl0ib5ajtmzq",197.0
 00-0036973,Travis Etienne,NO,RB,1999-01-26 00:00:00,5,25.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pwko5dybmjie8qqo4qz2",1182.0
 00-0036980,Elijah Moore,PHI,WR,2000-03-27 00:00:00,5,34.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wax90oyx9vs0x9j4nt5n",243.0
 00-0036984,Trey Sermon,ATL,RB,1999-01-30 00:00:00,5,88.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v46vmnu7aq1h8h1mztu4",156.0
@@ -228,7 +228,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0037156,Irvin Charles,SEA,WR,1997-04-13 00:00:00,4,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/smmnxshufwm9yn8z1rap",0.0
 00-0037157,Bam Knight,ARI,RB,2001-04-11 00:00:00,4,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mjxnlzlnnwlfqayeybut",261.0
 00-0038041,Jake Ferguson,DAL,TE,1999-01-18 00:00:00,4,129.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xpykb0tbosfwsn6dqstb",251.0
-00-0038046,Charlie Kolar,LAC,TE,1999-02-10 00:00:00,4,128.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wjguwfmbshhyuetf3lgs",50.0
+00-0038046,Charlie Kolar,LAC,TE,1999-02-10 00:00:00,4,128.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wjguwfmbshhyuetf3lgs",55.0
 00-0038090,Skyy Moore,GB,WR,2000-09-10 00:00:00,4,54.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/id9k0aylvgyq8lulabe3",64.0
 00-0038102,Kenny Pickett,CAR,QB,1998-06-06 00:00:00,4,20.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gw6lyiuevyuspfkglnmj",114.0
 00-0038104,Tyquan Thornton,KC,WR,2000-08-07 00:00:00,4,50.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bjqzuempyiwxe0hl7e5a",75.0
@@ -239,7 +239,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0037805,Jeremy Ruckert,NYJ,TE,2000-08-11 00:00:00,4,101.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xaphcbesydot56jiaonl",67.0
 00-0037809,Chig Okonkwo,WAS,TE,1999-09-08 00:00:00,4,143.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pzcez6pi9tpdqkmjjnzk",240.0
 00-0037816,Romeo Doubs,NE,WR,2000-04-13 00:00:00,4,132.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d27wez0jqd5vfcrjizpb",222.0
-00-0037834,Brock Purdy,SF,QB,1999-12-27 00:00:00,4,262.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xs2fyj1sqdgwvt9ihbri",214.0
+00-0037834,Brock Purdy,SF,QB,1999-12-27 00:00:00,4,262.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xs2fyj1sqdgwvt9ihbri",216.0
 00-0037837,Calvin Austin III,NYG,WR,1999-03-24 00:00:00,4,138.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/btwnwctluieli5tqktmn",95.0
 00-0037838,Isaiah Likely,NYG,TE,2000-04-18 00:00:00,4,139.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",206.0
 00-0037840,Kyren Williams,LA,RB,2000-08-26 00:00:00,4,164.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xti3pek6rmojqchakxpy",1153.0
@@ -262,7 +262,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0038559,Michael Wilson,ARI,WR,2000-02-23 00:00:00,3,94.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hm2b9z4zujjmbiyldh8n",218.0
 00-0038563,Tre Tucker,LV,WR,2001-03-08 00:00:00,3,100.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hazzk3hrcequzosdgzgv",197.0
 00-0038564,Cameron Latu,NE,TE,2000-02-24 00:00:00,3,101.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q8nkuhvhkvbgzpzcdbgq",0.0
-00-0038573,Derius Davis,LAC,WR,2000-09-11 00:00:00,3,125.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ykmeihbr6903smvblzgc",63.0
+00-0038573,Derius Davis,LAC,WR,2000-09-11 00:00:00,3,125.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ykmeihbr6903smvblzgc",67.0
 00-0038579,Aidan O'Connell,LV,QB,1998-09-01 00:00:00,3,135.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bcejxo7ofgk5pszhup12",39.0
 00-0038589,Josh Whyle,GB,TE,1999-09-08 00:00:00,3,147.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/an9hxzbzmg6kgkdai022",42.0
 00-0038597,Chase Brown,CIN,RB,2000-03-21 00:00:00,3,163.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tch3y6jlj7khvyi9jg0c",855.0
@@ -271,7 +271,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0038519,Nikko Remigio,HOU,WR,1999-11-04 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u7sld8wi9r3sllo3b5yk",5.0
 00-0038542,Bijan Robinson,ATL,RB,2002-01-30 00:00:00,3,8.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zaxetgy0p0ul6evlsf63",1284.0
 00-0038543,Jaxon Smith-Njigba,SEA,WR,2002-02-14 00:00:00,3,20.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yx1xjrupbqdknnjaq4a6",392.0
-00-0038544,Quentin Johnston,LAC,WR,2001-09-06 00:00:00,3,21.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lyvsrjh4mjb4dqwp6shm",179.0
+00-0038544,Quentin Johnston,LAC,WR,2001-09-06 00:00:00,3,21.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lyvsrjh4mjb4dqwp6shm",185.0
 00-0038547,Luke Schoonmaker,DAL,TE,1998-09-28 00:00:00,3,58.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/g1slhy5joxxfeudlzrh9",55.0
 00-0038555,Tank Bigsby,PHI,RB,2002-08-30 00:00:00,3,88.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vfkdjfpiyrcuzahrmfvn",325.0
 00-0038558,Darnell Washington,PIT,TE,2001-08-17 00:00:00,3,93.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/inwx7uipfktapaump5pj",82.0
@@ -279,7 +279,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0038409,Lew Nichols III,PIT,RB,2001-08-16 00:00:00,3,235.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/plqg1yngo8vvs8ths7aw",11.0
 00-0038416,Tyson Bagent,CHI,QB,2000-06-08 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/shhpyhrz7zl8s2t3jy0l",38.0
 00-0038440,Zavier Scott,CHI,RB,1999-07-17 00:00:00,3,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/se27wbirqcd063qwghyb",46.0
-00-0038454,Keaton Mitchell,LAC,RB,2002-01-17 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ztciwwpbyaffmckwrzdk",213.0
+00-0038454,Keaton Mitchell,LAC,RB,2002-01-17 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ztciwwpbyaffmckwrzdk",215.0
 00-0038476,Tommy DeVito,NE,QB,1998-08-07 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kpw2uxlkjkqxd7ksychq",60.0
 00-0038488,Brady Russell,SEA,RB,1998-08-31 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vfz3osmr3fgeoyu5us80",3.0
 00-0038489,Ben VanSumeren,KC,RB,2000-05-05 00:00:00,3,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/shd9cfyruhxubmubhinj",1.0
@@ -291,7 +291,6 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0038393,Dontayvion Wicks,PHI,WR,2001-06-16 00:00:00,3,159.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v1lt8kpvkn0qw5elyaoz",129.0
 00-0038394,Will Mallory,IND,TE,1999-06-22 00:00:00,3,162.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eti1fo2pwyhiihzpxiqo",25.0
 00-0038397,Evan Hull,ARI,RB,2000-10-26 00:00:00,3,176.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nljdoot20e71vinaigbe",28.0
-00-0038938,Jalin Hyatt,NYG,WR,2001-09-25 00:00:00,3,73.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqgvjckxe03pr4eup6m7",37.0
 00-0038951,Sean Tucker,TB,RB,2001-10-25 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wiarwjvy8p6bojlratp4",190.0
 00-0038976,Marvin Mims Jr.,DEN,WR,2002-03-19 00:00:00,3,63.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zbdjtph5xplbf4yocz0l",155.0
 00-0038977,Tank Dell,HOU,WR,1999-10-29 00:00:00,3,69.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwfuoyhr6o2urgwox2nb",143.0
@@ -299,14 +298,15 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0038994,Jordan Addison,MIN,WR,2002-01-27 00:00:00,3,23.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ty8e8iasniuuhto6qfdx",210.0
 00-0038996,Tucker Kraft,GB,TE,2000-11-03 00:00:00,3,78.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n6vu44jbq31rydoaadaq",167.0
 00-0038997,Josh Downs,KC,WR,2001-08-12 00:00:00,3,79.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cwwy3gtrin5tvvaf6ect",254.0
+00-0039021,Roschon Johnson,CHI,RB,2001-01-31 00:00:00,3,115.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mzfm6qlgvsa9i5bstqoa",226.0
 00-0038783,Nate Adkins,DEN,TE,1999-07-09 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hedaw0ksq5qdzp9uhe3w",35.0
-00-0038794,Jaleel McLaughlin,LAC,RB,2000-09-13 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqxfibzrwgg3xutf71fx",300.0
 00-0038797,Emanuel Wilson,SEA,RB,1999-05-08 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uorruvczsxzvffpbxu8z",414.0
 00-0038839,Mitchell Tinsley,CIN,WR,1999-09-15 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t4h8qtzndtvf6is6naew",13.0
 00-0038840,Brycen Tremayne,CAR,WR,1999-11-18 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/isc094ihkf69vzrlkiql",23.0
 00-0038896,Jacob Saylors,DET,RB,2000-03-08 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wunm6abfmikwaewmwkp7",6.0
 00-0038933,Dalton Kincaid,BUF,TE,1999-10-18 00:00:00,3,25.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cmrfup2mfx13pjb0qznw",198.0
 00-0038935,Brenton Strange,JAX,TE,2000-12-27 00:00:00,3,61.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/devxzxwf1sfficgncggm",131.0
+00-0038938,Jalin Hyatt,NYG,WR,2001-09-25 00:00:00,3,73.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqgvjckxe03pr4eup6m7",37.0
 00-0038679,Tyrell Shavers,BUF,WR,1999-08-18 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gbw0qf2xam6k8eygeoy8",18.0
 00-0038685,Chris Brooks,GB,RB,2000-01-11 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ityat7ltppdxe9t0imjd",139.0
 00-0038705,Emari Demercado,HOU,RB,1999-01-20 00:00:00,3,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wojuvwuzqhesa93iwlzd",203.0
@@ -323,7 +323,6 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0038621,DeMario Douglas,NE,WR,2000-12-08 00:00:00,3,210.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/m3fpxawsccoqsajtqlec",207.0
 00-0038640,Jalen Brooks,ARI,WR,2000-05-07 00:00:00,3,244.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xeg0tvg6klf0afgddkq6",26.0
 00-0038643,Brayden Willis,SF,TE,1999-11-11 00:00:00,3,247.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sdifjifrgrvunhiigdub",0.0
-00-0039338,Brock Bowers,LV,TE,2002-12-13 00:00:00,2,13.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/waorceny0ggpaeckaol8",237.0
 00-0039342,Xavier Legette,CAR,WR,2001-01-29 00:00:00,2,32.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yoyxkitrdqbkhyqncy5p",93.0
 00-0039344,Jonathon Brooks,CAR,RB,2003-07-21 00:00:00,2,46.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/txl39rwjrs2fkm1shtxh",37.0
 00-0039355,Luke McCaffrey,WAS,WR,2001-04-02 00:00:00,2,100.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xtxiwlkniuldrqg65n3q",30.0
@@ -331,14 +330,14 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0039359,Cade Stover,HOU,TE,2000-06-12 00:00:00,2,123.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ayunuq2btvrplk8s5aau",37.0
 00-0039361,Bucky Irving,TB,RB,2002-08-19 00:00:00,2,125.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vkc00rvnix3f2b96vkwo",738.0
 00-0039363,Isaac Guerendo,SF,RB,2000-06-28 00:00:00,2,129.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uy1bdu0dokosyzl4ohmi",99.0
-00-0039150,Bryce Young,CAR,QB,2001-07-25 00:00:00,3,1.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vcvhmxvxw2a3armle0af",153.0
+00-0039364,Sione Vaki,DET,RB,2001-07-30 00:00:00,2,132.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",83.0
 00-0039163,C.J. Stroud,HOU,QB,2001-10-03 00:00:00,3,2.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tt4zrtxlhifaljhj0rn7",178.0
 00-0039164,Anthony Richardson,IND,QB,2002-05-22 00:00:00,3,4.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wrddeyklfcgk9qybgofq",143.0
 00-0039165,Zach Charbonnet,SEA,RB,2001-01-08 00:00:00,3,52.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cuuyog0lpxfaj0y0huvp",631.0
 00-0039236,Johnny Wilson,PHI,WR,2001-04-03 00:00:00,2,185.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/azz7slr16byvcvbnaifa",5.0
 00-0039299,George Holani,SEA,RB,1999-12-16 00:00:00,2,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pgwvv5qhcmnwf3tomy1a",77.0
 00-0039337,Malik Nabers,NYG,WR,2003-07-28 00:00:00,2,6.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3edoyyuomqlovvp9ixc",210.0
-00-0039066,Michael Mayer,LV,TE,2001-07-06 00:00:00,3,35.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/twnkr9uq1phvukxb5jmh",134.0
+00-0039338,Brock Bowers,LV,TE,2002-12-13 00:00:00,2,13.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/waorceny0ggpaeckaol8",237.0
 00-0039067,Rashee Rice,KC,WR,2000-04-22 00:00:00,3,55.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qhkbqrydjeur8zvrrmfl",208.0
 00-0039074,Davis Allen,LA,TE,2001-02-03 00:00:00,3,175.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iweydtcrfchsl3mt6jtd",56.0
 00-0039075,Puka Nacua,LA,WR,2001-05-29 00:00:00,3,177.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ipy6qw7hdygdfc8k86ba",423.0
@@ -346,7 +345,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0039139,Jahmyr Gibbs,DET,RB,2002-03-20 00:00:00,3,12.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",1171.0
 00-0039144,Luke Musgrave,GB,TE,2000-09-02 00:00:00,3,42.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jchchyfhiycpvm5zzn2y",65.0
 00-0039146,Jayden Reed,GB,WR,2000-04-28 00:00:00,3,50.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uhb95fij1uo92ymqxpmg",176.0
-00-0039021,Roschon Johnson,CHI,RB,2001-01-31 00:00:00,3,115.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mzfm6qlgvsa9i5bstqoa",226.0
+00-0039150,Bryce Young,CAR,QB,2001-07-25 00:00:00,3,1.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vcvhmxvxw2a3armle0af",153.0
 00-0039032,Tyjae Spears,TEN,RB,2001-06-15 00:00:00,3,81.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/muogqv7ht7djqi97snjv",421.0
 00-0039040,De'Von Achane,MIA,RB,2001-10-13 00:00:00,3,84.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xk1xwio0bryfxo1ylweu",757.0
 00-0039041,Elijah Higgins,ARI,TE,2000-10-27 00:00:00,3,197.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qgvtaa0gekopg4ad6vqe",83.0
@@ -354,7 +353,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0039062,Jonathan Mingo,DAL,WR,2001-04-20 00:00:00,3,39.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u2b8s2s0ix5hntyg3eog",67.0
 00-0039064,Zay Flowers,BAL,WR,2000-09-11 00:00:00,3,22.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xzhto2dejy2pflkfx40c",340.0
 00-0039065,Sam LaPorta,DET,TE,2001-01-12 00:00:00,3,34.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxlk7ysg2nfq6h6ntdcu",237.0
-00-0039738,Blake Corum,LA,RB,2000-11-25 00:00:00,2,83.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/axzqbqjkrbwfzodwwakq",401.0
+00-0039066,Michael Mayer,LV,TE,2001-07-06 00:00:00,3,35.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/twnkr9uq1phvukxb5jmh",134.0
 00-0039739,Roman Wilson,PIT,WR,2001-06-19 00:00:00,2,84.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xuhjoscmhmmsutbvfmrs",32.0
 00-0039746,Will Shipley,PHI,RB,2002-08-29 00:00:00,2,127.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pvpaepncsdfgzdubkuhg",102.0
 00-0039751,Jordan Whittington,LA,WR,2000-10-01 00:00:00,2,213.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/enqcg1lgjkuk0hqz3qjc",47.0
@@ -362,7 +361,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0039792,Devontez Walker,BAL,WR,2001-06-19 00:00:00,2,113.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x3x3k5ispk44ms0f7vrv",15.0
 00-0039793,AJ Barner,SEA,TE,2002-05-03 00:00:00,2,121.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/i0esiguve9if4ts5mm1q",134.0
 00-0039794,Braelon Allen,NYJ,RB,2004-01-20 00:00:00,2,134.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x78ebxfvyyuemrxyank1",327.0
-00-0039623,Mason Tipton,NO,WR,2000-09-27 00:00:00,2,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lvy1a9wrw67v6ndusdrf",29.0
+00-0039796,Rasheen Ali,BAL,RB,2001-02-16 00:00:00,2,165.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zwjrkzu3ia3cfrwgotqt",32.0
 00-0039626,Cole Burgess,PIT,WR,2000-02-11 00:00:00,2,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vlp9c4lmddujjj46gz6p",0.0
 00-0039631,Cam Grandy,CIN,TE,1999-11-19 00:00:00,2,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uay5dmniqx1baal3q3uu",7.0
 00-0039648,David Martin-Robinson,TEN,TE,1999-12-26 00:00:00,2,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iseuxie4lvoniqfflll8",5.0
@@ -370,7 +369,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0039710,Jeshaun Jones,MIN,WR,1999-12-22 00:00:00,2,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lulcwap1sfbihl5jvimk",2.0
 00-0039732,Bo Nix,DEN,QB,2000-02-25 00:00:00,2,12.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zvo9xatffmqn9lnukpgk",227.0
 00-0039737,Tip Reiman,ARI,TE,2001-09-17 00:00:00,2,82.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yfi3fqch6kzqrcvuptal",9.0
-00-0039410,Ryan Flournoy,DAL,WR,1999-10-27 00:00:00,2,216.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqwq3cgpqu7j9hzoyicx",98.0
+00-0039738,Blake Corum,LA,RB,2000-11-25 00:00:00,2,83.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/axzqbqjkrbwfzodwwakq",401.0
 00-0039424,Devaughn Vele,NO,WR,1997-12-12 00:00:00,2,235.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qt1phcijlgeilrf4zpef",119.0
 00-0039451,Isaiah Williams,NYJ,WR,2001-01-29 00:00:00,2,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ropm1zstod6hzfazgmcl",53.0
 00-0039491,Jalen Coker,CAR,WR,2001-10-30 00:00:00,2,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yynz8rxen6tsvhojggiv",117.0
@@ -378,15 +377,15 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0039577,Kedon Slovis,ARI,QB,2001-04-11 00:00:00,2,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nm8a2s0az2xryr4l2aho",4.0
 00-0039589,Kameron Johnson,TB,WR,2002-03-17 00:00:00,2,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ms7auybbkq1nwbd2ev0d",9.0
 00-0039603,British Brooks,HOU,RB,1999-11-18 00:00:00,2,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w5ypiyfrt104066oxxvu",18.0
-00-0039364,Sione Vaki,DET,RB,2001-07-30 00:00:00,2,132.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",83.0
-00-0039365,Jacob Cowing,SF,WR,2001-02-04 00:00:00,2,135.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uarciagmnzmyzs102dv6",12.0
+00-0039623,Mason Tipton,NO,WR,2000-09-27 00:00:00,2,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lvy1a9wrw67v6ndusdrf",29.0
+00-0039365,Jacob Cowing,SF,WR,2001-02-04 00:00:00,2,135.0,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uarciagmnzmyzs102dv6",12.0
 00-0039373,Audric Estime,NO,RB,2003-09-06 00:00:00,2,147.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lcoend1mysjfhl8f4rrt",201.0
 00-0039376,Spencer Rattler,NO,QB,2000-09-28 00:00:00,2,150.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tmqufmj0wwwnl5zr4w7a",58.0
 00-0039384,Tyrone Tracy Jr.,NYG,RB,1999-11-23 00:00:00,2,166.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",471.0
-00-0039391,Kimani Vidal,LAC,RB,2001-08-28 00:00:00,2,181.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqdctdun0bv60d5ziwtl",286.0
+00-0039391,Kimani Vidal,LAC,RB,2001-08-28 00:00:00,2,181.0,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqdctdun0bv60d5ziwtl",286.0
 00-0039398,Joe Milton III,PHI,QB,2000-03-06 00:00:00,2,193.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q1lvxvmbqvuugstosnv1",39.0
 00-0039407,Dylan Laube,LV,RB,1999-12-14 00:00:00,2,208.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lpizdza73bgksstymv5t",22.0
-00-0039918,Caleb Williams,CHI,QB,2001-11-18 00:00:00,2,1.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/h4qs11kutwiw7whekmyt",206.0
+00-0039410,Ryan Flournoy,DAL,WR,1999-10-27 00:00:00,2,216.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqwq3cgpqu7j9hzoyicx",98.0
 00-0039919,Rome Odunze,CHI,WR,2002-06-03 00:00:00,2,9.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kqxetflykjn9clz04k68",152.0
 00-0039920,Malachi Corley,CLE,WR,2002-03-21 00:00:00,2,65.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lay1p8pvwrglmqorc6ev",33.0
 00-0039921,Trey Benson,ARI,RB,2002-07-23 00:00:00,2,66.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/liruc5jotnsi4ue9p9yx",111.0
@@ -394,15 +393,15 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0039936,Thomas Yassmin,GB,TE,1999-10-21 00:00:00,2,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dojmdkrk14lr14g8wr3o",0.0
 00-0040009,Savion Williams,GB,WR,2001-11-22 00:00:00,1,87.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/snmedlu4ra62snufe1qg",53.0
 00-0040014,Kyle McCord,MIA,QB,2002-09-19 00:00:00,1,181.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dyekrxw6yeuspzik5pg3",10.0
-00-0039893,Brian Thomas Jr.,JAX,WR,2002-10-08 00:00:00,2,23.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/plnekkriys4cm11rnxwl",160.0
+00-0040024,Darius Cooper,PHI,WR,2001-11-22 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pe71oe4eoyyfnq80fkxc",31.0
 00-0039894,Xavier Worthy,KC,WR,2003-04-27 00:00:00,2,28.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u6fmnffwteccoxn3uguq",170.0
 00-0039901,Keon Coleman,BUF,WR,2003-05-17 00:00:00,2,33.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/garesglkqop2fvgc5bgh",95.0
 00-0039910,Jayden Daniels,WAS,QB,2000-12-18 00:00:00,2,2.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gfz8k5onuqjrche9ogqc",269.0
 00-0039912,Ben Sinnott,WAS,TE,2002-06-14 00:00:00,2,53.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ilkrv6dqajndnlsbmv8f",23.0
-00-0039915,Ladd McConkey,LAC,WR,2001-11-11 00:00:00,2,34.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q2sk7yforrkiusvruo1o",184.0
+00-0039915,Ladd McConkey,LAC,WR,2001-11-11 00:00:00,2,34.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q2sk7yforrkiusvruo1o",187.0
 00-0039916,Ricky Pearsall,SF,WR,2000-09-09 00:00:00,2,31.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rrv2qhkjqagb8ibzwakv",72.0
 00-0039917,Michael Penix Jr.,ATL,QB,2000-05-08 00:00:00,2,8.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mip4kogkqxwkkya6mvmh",58.0
-00-0039849,Marvin Harrison Jr.,HOU,WR,2002-08-11 00:00:00,2,4.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwpoo1icpnh8emjvqaii",127.0
+00-0039918,Caleb Williams,CHI,QB,2001-11-18 00:00:00,2,1.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/h4qs11kutwiw7whekmyt",206.0
 00-0039851,Drake Maye,NE,QB,2002-08-30 00:00:00,2,3.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mkauzrg7vo8lfziigsbg",206.0
 00-0039855,Jalen McMillan,TB,WR,2001-12-07 00:00:00,2,92.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s8tlj5wsi6cq8kjhp06v",57.0
 00-0039868,Troy Franklin,DEN,WR,2003-02-06 00:00:00,2,102.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wgfbgxjntyqzojpizgaj",113.0
@@ -410,7 +409,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0039875,Ray Davis,BUF,RB,1999-11-20 00:00:00,2,128.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o1pjw2vvag9cz7bw1kte",224.0
 00-0039880,Malik Washington,MIA,WR,2000-10-20 00:00:00,2,184.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uainpdjrwkwk9zjdxpem",146.0
 00-0039890,Adonai Mitchell,NYJ,WR,2002-10-08 00:00:00,2,52.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwwacoa3pqapd7pgahfx",86.0
-00-0039796,Rasheen Ali,BAL,RB,2001-02-16 00:00:00,2,165.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zwjrkzu3ia3cfrwgotqt",32.0
+00-0039893,Brian Thomas Jr.,JAX,WR,2002-10-08 00:00:00,2,23.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/plnekkriys4cm11rnxwl",160.0
 00-0039798,Isaiah Davis,NYJ,RB,2002-02-21 00:00:00,2,173.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hu1nd44ufmxeozkfqyzw",123.0
 00-0039811,MarShawn Lloyd,GB,RB,2001-01-05 00:00:00,2,88.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xp8sd4enimuk4zd0aqgu",86.0
 00-0039814,Erick All,CIN,TE,2000-09-13 00:00:00,2,115.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ifkhcxze7lnxkpzjvsmk",28.0
@@ -418,7 +417,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0039824,Jared Wiley,KC,TE,2000-11-02 00:00:00,2,131.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbu14rgh4wchepqsrgb0",2.0
 00-0039843,Qadir Ismail,CHI,TE,2000-02-17 00:00:00,2,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/twyopxrjsmlmp0xg0gfi",0.0
 00-0039847,Theo Johnson,NYG,TE,2001-02-26 00:00:00,2,107.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fv2jbzlocr1o3ahkru43",80.0
-00-0040189,Oronde Gadsden II,LAC,TE,2003-06-25 00:00:00,1,165.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r8b4oghjwhw8x9nv1wbs",72.0
+00-0039849,Marvin Harrison Jr.,HOU,WR,2002-08-11 00:00:00,2,4.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwpoo1icpnh8emjvqaii",127.0
 00-0040194,Jackson Hawes,BUF,TE,2000-12-06 00:00:00,1,173.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bbtxdsarj1yiiaujkkcg",18.0
 00-0040198,Ollie Gordon II,MIA,RB,2004-01-15 00:00:00,1,179.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bv33rgypaauv7sealwkr",260.0
 00-0040203,Will Howard,PIT,QB,2001-09-24 00:00:00,1,185.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wzt7xj9ownxfit5igpcd",0.0
@@ -426,15 +425,15 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0040208,Tahj Brooks,CIN,RB,2002-05-13 00:00:00,1,193.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s89clgkij0ytcmrkdydt",28.0
 00-0040211,Graham Mertz,HOU,QB,2000-12-06 00:00:00,1,197.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ozpvucyvnkacui0jq0is",0.0
 00-0040215,Gavin Bartholomew,MIN,TE,2003-04-30 00:00:00,1,202.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/amlveslginvwifpkih1q",12.0
-00-0040162,Dylan Sampson,CLE,RB,2004-09-14 00:00:00,1,126.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/den1hzzomdxfcsgk88o5",160.0
+00-0040225,Thomas Fidone II,NYG,TE,2002-09-20 00:00:00,1,219.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vbaqpkcxcfwh9dhzescy",2.0
 00-0040164,Jaylin Lane,WAS,WR,2002-05-01 00:00:00,1,128.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fa5ufxqxs3hzioih3cfb",19.0
 00-0040170,Elic Ayomanor,TEN,WR,2003-06-03 00:00:00,1,136.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xozpynzjbuorn6ixdjh3",71.0
-00-0040172,Jordan Watkins,SF,WR,2002-02-15 00:00:00,1,138.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/agcwewjrj4dfssqkzksp",19.0
-00-0040177,Jordan James,SF,RB,2004-03-29 00:00:00,1,147.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/un9cfqnwdzugrcy8caoh",11.0
+00-0040172,Jordan Watkins,SF,WR,2002-02-15 00:00:00,1,138.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/agcwewjrj4dfssqkzksp",20.0
+00-0040177,Jordan James,SF,RB,2004-03-29 00:00:00,1,147.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/un9cfqnwdzugrcy8caoh",16.0
 00-0040179,DJ Giddens,IND,RB,2003-08-26 00:00:00,1,151.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rfn0ulc1rs7ejcuc1f6j",39.0
-00-0040184,KeAndre Lambert-Smith,LAC,WR,2001-10-16 00:00:00,1,158.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xhhzgylwh0ptvpaghnuu",12.0
+00-0040184,KeAndre Lambert-Smith,LAC,WR,2001-10-16 00:00:00,1,158.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xhhzgylwh0ptvpaghnuu",13.0
 00-0040187,Mitchell Evans,CAR,TE,2003-05-18 00:00:00,1,163.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yruhsxdnyfaa7iswn1dp",44.0
-00-0040128,Tyler Warren,IND,TE,2002-05-24 00:00:00,1,14.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ggbgv9okpladwqzth5l5",136.0
+00-0040189,Oronde Gadsden II,LAC,TE,2003-06-25 00:00:00,1,165.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r8b4oghjwhw8x9nv1wbs",73.0
 00-0040129,Emeka Egbuka,TB,WR,2002-10-14 00:00:00,1,19.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/z224kbzs62rjuykc0vha",118.0
 00-0040130,Jayden Higgins,HOU,WR,2002-12-15 00:00:00,1,34.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/peviul8sbevk4dtklvpg",41.0
 00-0040131,Kyle Williams,NE,WR,2002-11-13 00:00:00,1,69.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d31ahhl7yt97gu8iei8v",19.0
@@ -442,7 +441,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0040138,Jaylin Noel,HOU,WR,2002-09-04 00:00:00,1,79.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ysyfwwvlkop9rd3lbck9",55.0
 00-0040142,Kaleb Johnson,GB,RB,2003-08-14 00:00:00,1,83.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vmfywjn8szdf8m3aqnkf",96.0
 00-0040154,Tai Felton,MIN,WR,2003-03-15 00:00:00,1,102.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gylfmv9ivsu0rsc1g5uo",20.0
-00-0040024,Darius Cooper,PHI,WR,2001-11-22 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pe71oe4eoyyfnq80fkxc",31.0
+00-0040162,Dylan Sampson,CLE,RB,2004-09-14 00:00:00,1,126.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/den1hzzomdxfcsgk88o5",160.0
 00-0040058,Nick Kallerup,SEA,TE,2001-03-27 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eetx8ba2ztsmk9wabbzp",0.0
 00-0040078,Brashard Smith,KC,RB,2003-04-11 00:00:00,1,228.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xnf4x6b9a2yunsc0gaej",70.0
 00-0040081,Jake Briningstool,KC,TE,2002-12-09 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q7n84oth87v1glz5a5sz",4.0
@@ -450,6 +449,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0040122,Ashton Jeanty,LV,RB,2003-12-02 00:00:00,1,6.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/syspis1mntov9kgspb7r",544.0
 00-0040124,Tetairoa McMillan,CAR,WR,2003-04-05 00:00:00,1,8.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gilgvjemumd6kpc9eiku",141.0
 00-0040126,Colston Loveland,CHI,TE,2004-04-09 00:00:00,1,10.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tdeidev1typrqjijtb3a",100.0
+00-0040128,Tyler Warren,IND,TE,2002-05-24 00:00:00,1,14.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ggbgv9okpladwqzth5l5",136.0
 00-0040556,Corey Kiner,NE,RB,2002-01-21 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zz4imen7bzozyeicm1mn",94.0
 00-0040563,Efton Chism III,NE,WR,2001-10-26 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zbnf3ujmwprzgjnwdtlo",24.0
 00-0040568,Lan Larison,NE,RB,2001-10-11 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oi8ulttyhcueekl7dw9z",12.0
@@ -457,7 +457,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0040582,Arian Smith,NYJ,WR,2001-10-11 00:00:00,1,110.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/asywvwrn6zhlidxothqn",11.0
 00-0040583,Woody Marks,HOU,RB,2000-12-29 00:00:00,1,116.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ksk0fjj4bl9jvfh2s0rm",382.0
 00-0040584,Gunnar Helm,TEN,TE,2002-09-06 00:00:00,1,120.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vxm3tzziboxezsb9thjm",78.0
-00-0040589,Kurtis Rourke,SF,QB,2000-10-25 00:00:00,1,227.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rq4swf5c2ar45ljuc0w2",0.0
+00-0040589,Kurtis Rourke,SF,QB,2000-10-25 00:00:00,1,227.0,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rq4swf5c2ar45ljuc0w2",0.0
 00-0040464,DJ Uiagalelei,LAC,QB,2001-04-17 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uxkbvrw5eu41udzsesnu",5.0
 00-0040466,Raheim Sanders,CLE,RB,2002-06-08 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f",78.0
 00-0040488,Carter Runyon,LV,TE,2001-07-23 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q8knlo3npxhjxiyyx4h6",1.0
@@ -466,7 +466,6 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0040509,Ben Yurosek,MIN,TE,2002-03-17 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v03auprkmgp733ks9un4",9.0
 00-0040522,Xavier Restrepo,TEN,WR,2002-04-12 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f8aoygwmzxztmfrmo8tc",19.0
 00-0040534,Ke'Shawn Williams,ARI,WR,2001-12-27 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r7enwgccqv93feuoeurz",3.0
-00-0040259,Gage Larvadain,BAL,WR,2003-01-03 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k0olwdxot32da8syp0a2",8.0
 00-0040277,Jahdae Walker,CHI,WR,2002-07-05 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fwpj1g5yuigrhbch7szt",7.0
 00-0040298,Andrew Armstrong,KC,WR,2000-10-31 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkw32xqnimm6dvx2qfvl",4.0
 00-0040363,Keleki Latu,BUF,TE,2002-08-13 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yppefrczshhvnyrgghsi",6.0
@@ -474,7 +473,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0040398,Brady Cook,MIA,QB,2001-10-12 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cnek1ugisgarhb16fusi",13.0
 00-0040429,Josh Williams,TB,RB,2000-06-09 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c2zxbiz8153usfggosvv",7.0
 00-0040432,Beaux Collins,ATL,WR,2002-12-16 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v2voy9ptjslx6ivbufke",3.0
-00-0040225,Thomas Fidone II,NYG,TE,2002-09-20 00:00:00,1,219.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vbaqpkcxcfwh9dhzescy",2.0
+00-0040461,Luke Grimm,LAC,WR,2001-08-08 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/msl5b0uckldeci4bztpl",0.0
 00-0040234,Quinn Ewers,JAX,QB,2003-03-15 00:00:00,1,231.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bbcwyjuhyijtqe7jo274",9.0
 00-0040236,Kyle Monangai,CHI,RB,2002-06-06 00:00:00,1,233.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sdrq7yje01g4fvsikoga",304.0
 00-0040237,Tez Johnson,TB,WR,2002-05-18 00:00:00,1,235.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ajbnpagviw0glrhf5a2e",56.0
@@ -482,6 +481,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0040240,Caleb Lohner,DEN,TE,2001-10-01 00:00:00,1,241.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/larx1n07ooq73y5gy3av",0.0
 00-0040242,Jacory Croskey-Merritt,WAS,RB,2001-04-12 00:00:00,1,245.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qew4qhlj4yuf50voko61",318.0
 00-0040244,Moliki Matavao,NO,TE,2003-03-17 00:00:00,1,248.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q0qkssp2wjqgwqutfijl",2.0
+00-0040259,Gage Larvadain,BAL,WR,2003-01-03 00:00:00,1,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k0olwdxot32da8syp0a2",8.0
 00-0040734,TreVeyon Henderson,NE,RB,2002-10-22 00:00:00,1,38.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ac50ezemcsqyjkrfrzgt",272.0
 00-0040735,Luther Burden III,CHI,WR,2003-12-12 00:00:00,1,39.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyuwdz7pbowdkwzq2tg5",124.0
 00-0040736,Mason Taylor,NYJ,TE,2004-05-08 00:00:00,1,42.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lejmnygqgkeu7ujr7x36",75.0
@@ -495,11 +495,11 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0040715,Cam Skattebo,NYG,RB,2002-02-05 00:00:00,1,105.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",298.0
 00-0040718,Travis Hunter,JAX,WR,2003-05-18 00:00:00,1,2.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/absw1gfqoiztajjagmf6",46.0
 00-0040719,Bhayshul Tuten,JAX,RB,2002-02-14 00:00:00,1,104.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ryjnphuyjbedmgpx5qqj",292.0
-00-0040727,Tre Harris,LAC,WR,2002-02-28 00:00:00,1,55.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v5ofh8jggzo8rygtpwl7",68.0
+00-0040727,Tre Harris,LAC,WR,2002-02-28 00:00:00,1,55.0,INA,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v5ofh8jggzo8rygtpwl7",68.0
 00-0040729,Jack Bech,LV,WR,2002-12-18 00:00:00,1,58.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/feplgtl0x1svqen9szwv",39.0
 00-0040730,RJ Harvey,DEN,RB,2001-02-04 00:00:00,1,60.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/szxmro5enrxlscvv67xg",260.0
 00-0040663,Harold Fannin Jr.,CLE,TE,2004-07-20 00:00:00,1,67.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fxublmpnxx9uggsddwik",141.0
-00-0040666,Omarion Hampton,LAC,RB,2003-03-16 00:00:00,1,22.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lf2jxvxnbexlinoydbej",364.0
+00-0040666,Omarion Hampton,LAC,RB,2003-03-16 00:00:00,1,22.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lf2jxvxnbexlinoydbej",380.0
 00-0040667,Matthew Golden,GB,WR,2003-08-01 00:00:00,1,23.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dbjki6b0swksr7mk17wk",109.0
 00-0040668,Shedeur Sanders,CLE,QB,2002-02-07 00:00:00,1,144.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/joe08hz6to2madpko8zl",46.0
 00-0040669,Isaac TeSlaa,DET,WR,2002-02-20 00:00:00,1,70.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn",31.0
@@ -572,7 +572,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0041047,Chris Brazzell II,CAR,WR,2003-10-23 00:00:00,0,83.0,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jdmycletwhknhs9oth1f",0.0
 00-0041048,Ted Hurst III,TB,WR,2004-07-02 00:00:00,0,84.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mmf6qmo6a2evw4feupcm",27.0
 00-0041051,Zavion Thomas,CHI,WR,2004-02-14 00:00:00,0,89.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oqdpvuf3w45eelcjblq7",13.0
-00-0041052,Kaelon Black,SF,RB,2001-10-17 00:00:00,0,90.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwgkzr1ysr32jc79zfnt",108.0
+00-0041052,Kaelon Black,SF,RB,2001-10-17 00:00:00,0,90.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwgkzr1ysr32jc79zfnt",117.0
 00-0041056,Cade Klubnik,NYJ,QB,2003-10-10 00:00:00,0,110.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wjng4c61gqtlf3ah2mgi",3.0
 00-0041067,Bryce Lance,NO,WR,2002-08-20 00:00:00,0,136.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sst98duh0vwxfdaezkvc",9.0
 00-0041069,Colbie Young,CIN,WR,2002-07-24 00:00:00,0,140.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n4irmipxyl87b6jmudte",6.0
@@ -591,7 +591,7 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0033869,Mitchell Trubisky,TEN,QB,1994-08-20 00:00:00,9,2.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/j0qtdgphb0ufvfglf34b",264.0
 00-0033873,Patrick Mahomes,KC,QB,1995-09-17 00:00:00,9,10.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wdckwtob1lybvkmxnf7p",536.0
 00-0033881,Evan Engram,DEN,TE,1994-09-02 00:00:00,9,23.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nucl2dxmpvhlywhyro8o",588.0
-00-0033885,David Njoku,LAC,TE,1996-07-10 00:00:00,9,29.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/y4g1iayqrbrhdvkqywpx",403.0
+00-0033885,David Njoku,LAC,TE,1996-07-10 00:00:00,9,29.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/y4g1iayqrbrhdvkqywpx",407.0
 00-0033319,Nick Mullens,SEA,QB,1995-03-21 00:00:00,9,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/haxwyajgngz6quuyqg19",62.0
 00-0033375,Tim Patrick,NYJ,WR,1993-11-23 00:00:00,9,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hzzzzdwgxmowculsr6q2",198.0
 00-0033376,Patrick Ricard,NYG,RB,1994-05-27 00:00:00,9,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nm7ezh46zd5bdxaxz6a9",64.0
@@ -604,8 +604,8 @@ gsis_id,full_name,team,position,birth_date,years_exp,draft_number,status,headsho
 00-0033119,Jacoby Brissett,BAL,QB,1992-12-11 00:00:00,10,91.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hcfyuh47s3um8k7gwq7z",324.0
 00-0033217,Mo Alie-Cox,IND,TE,1993-09-19 00:00:00,9,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/y7kf6jf3moyydyf69y4y",131.0
 00-0033246,Johnny Mundt,PHI,TE,1994-11-23 00:00:00,9,,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gbsnomwbzavt5124vvaz",80.0
-00-0033280,Christian McCaffrey,SF,RB,1996-06-07 00:00:00,9,8.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/st82s2ytyzanatcmkqck",2510.0
-00-0033288,George Kittle,SF,TE,1993-10-09 00:00:00,9,146.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vkicdglglkyukgyxtmpx",663.0
+00-0033280,Christian McCaffrey,SF,RB,1996-06-07 00:00:00,9,8.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/st82s2ytyzanatcmkqck",2532.0
+00-0033288,George Kittle,SF,TE,1993-10-09 00:00:00,9,146.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vkicdglglkyukgyxtmpx",667.0
 00-0033293,Aaron Jones,MIN,RB,1994-12-02 00:00:00,9,182.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bktkfvgfwujkdbzkcfim",2105.0
 00-0033307,Kendrick Bourne,ARI,WR,1995-08-04 00:00:00,9,,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yzfa94cmhpcqamrwzdzk",375.0
 00-0041529,Kevin Coleman Jr.,MIA,WR,2003-09-10 00:00:00,0,177.0,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nqqd4zjnxephjb4qziww",19.0
